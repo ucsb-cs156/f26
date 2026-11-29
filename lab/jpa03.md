@@ -130,7 +130,7 @@ Clone that repo somewhere and cd into it.
 
 <details markdown="1">
 <summary markdown="1">
-Click the triangle if you need a reminder on how to clone a repo
+A reminder on how to clone a repo
 </summary>
 
 As in previous labs, you should have a directory somewhere, perhaps `~/cs156` in which you clone the repos you work on in this course.
@@ -478,7 +478,7 @@ So if you lose points on more than one of these items, then before you change an
 
 <details markdown="1">
 <summary>
-Click the triangle for a list of tasks the instructor should do prior releasing this lab.
+List of tasks the instructor should do prior to releasing this lab.
 </summary>
 
 * Create {{page.title}} repos 

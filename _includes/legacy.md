@@ -4,8 +4,6 @@ table * td,th {
     min-width: 0px;
     text-align: center;
     /* background-color: aqua; */
-    padding: 0px;
-    margin: 0px;
 }
 
 </style>

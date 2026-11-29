@@ -100,9 +100,8 @@ The dropdown box below will contain information about issues/problems we run int
 For instructions on how to setup Chromatic for team02, see here: <https://ucsb-cs156.github.io/topics/chromatic/>
 
 <details markdown="1">
-<summary markdown="1">
-
-### Yellow Circle on Chromatic Checks (Github Actions)
+<summary>
+<b>Yellow Circle on Chromatic Checks (Github Actions)</b>
 </summary>
 
 If you find that one of the Github Actions related to Chromatic is not finishing (i.e. stays as a permanent yellow circle), consult this page for hints on what to do:

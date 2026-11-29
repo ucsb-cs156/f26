@@ -147,7 +147,7 @@ The grading rubric is as follows:
 
 <details markdown="1">
 <summary>
-Click the triangle for a list of tasks the instructor should do prior releasing this lab.
+List of tasks the instructor should do prior to releasing this lab.
 </summary>
 
 * Create a Canvas assignment for {{page.title}}

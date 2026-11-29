@@ -304,7 +304,7 @@ When you have a running web app on Dokku, make a submission on Gradescope here:
 # Staff Info
 
 <details markdown="1">
-<summary markdown="1">Information in this section is for staff.  You can click on the triangle to see the staff info if you like.
+<summary markdown="1">Information in this section is for staff.  You are welcome to read it if you like.
 </summary>
 
 ## Before this lab
