@@ -64,12 +64,13 @@ This app is a full-stack web app with:
   open pull requests targetting the `main` branch.
 
 The configuration and deployment of the app can be broken down into several parts:
-* Setting up SSL (https) for your dokku app
+* Deciding on the name of your dokku app, which determines the web address where it will run
 * Configuring Google OAuth (this can be tested on localhost first)
 * Setting up the dokku app
+* Configuring a postgres database on Dokku
 * Connecting it to a Github repo
 * Configuring https
-* Configuring a postgres database on Dokku
+* Putting a link to your running app in your `README.md`, so that the Gradescope autograder can find it
 
 Here is an example of the app you'll be implementing, up and running. Try logging in with your UCSB Google Credentials:
 
@@ -104,6 +105,10 @@ The two database tables that can be maintained by the backend of this app are:
 </table>
 
 In this lab, you will be mostly concentrating on how to *configure* an app that has these capabilities on dokku.  There is a later assignment (team01) where we'll be focusing on how to actually add new endpoints into the app for additional database tables.
+
+A note on how to use these instructions: this page is your "home base" for the lab.  Several of the steps below send you to the `README.md` file in your repo, or to other pages, for the details.  Each time, we'll tell you which part to do, and where to stop.  When you get to that point, **come back to this page** and continue from where you left off.
+
+In particular, you are not finished when your app is running on Dokku: Step 5 and Step 6 on this page are what make it possible for your work to be graded.
 
 So, let's get started!
 
@@ -239,16 +244,48 @@ Using OAuth sidesteps this issue:
 
 Implementing OAuth can be tricky at first, but once you get the hang of it, it's far easier than everything you would need to do to really work with usernames/passwords securely and safely.
 
+### First, decide on the name of your Dokku app
+
+You won't create your app on Dokku until Step 4.  But you need to decide *now* what it is going to be called, because the Google OAuth setup that you are about to do asks for the web address where your app will be running on Dokku, and that address has the name of the app in it.
+
+Fortunately, there isn't much to decide:
+
+* The name of your Dokku app is <tt>{{page.title}}-<i>yourGithubId</i></tt>, i.e. the same as the name of your repo.
+  (If your Github Id has uppercase letters in it, use lowercase letters instead; Dokku app names can't contain uppercase letters.)
+* Your Dokku machine is <tt>dokku-<i>xx</i>.cs.ucsb.edu</tt>, where <tt><i>xx</i></tt> is your two-digit team/dokku number; it's the same machine that you used for jpa01 and jpa02.
+
+So the web address of your app is going to be:
+
+<tt>https://{{page.title}}-<i>yourGithubId</i>.dokku-<i>xx</i>.cs.ucsb.edu</tt>
+
+Write that address down, with your own Github Id and dokku number filled in.  You'll need it in three places, and it has to be the same in all three:
+
+1. In this step, when you set up Google OAuth.  The instructions will ask you for an "Authorized redirect URI" for Dokku, and they refer to the name of your app as <tt><i>myappname</i></tt>.  For this lab, what you enter there is:
+
+   <tt>https://{{page.title}}-<i>yourGithubId</i>.dokku-<i>xx</i>.cs.ucsb.edu/login/oauth2/code/google</tt>
+2. In Step 4, when you create the app on Dokku with <tt>dokku apps:create {{page.title}}-<i>yourGithubId</i></tt>, and in each of the `dokku` commands that follow.
+3. In Step 5, when you put a link to your running app in your `README.md`.
+
+It may seem strange to give Google the address of an app that doesn't exist yet, but it's fine: Google just stores the address, and doesn't use it until someone tries to log in to the app at that address.  What matters is that the name you use when you create the app in Step 4 matches what you entered here; if it doesn't, you'll get an error from Google when you try to log in to your app on Dokku.
+
 ### Steps to Configure your app
 
-The next step is to read through the [`README.md`]({{page.starter_repo}}/blob/main/README.md) and configure your app as indicated there.
+The next step is to read through the [`README.md`]({{page.starter_repo}}/blob/main/README.md) and configure your app for localhost as indicated there.
 
 As shown in the [`README.md`]({{page.starter_repo}}/blob/main/README.md), these steps include the following.  Each of these is documented in files linked to from the [`README.md`]({{page.starter_repo}}/blob/main/README.md) file so we won't repeat those here; we'll just link to them.
 
 1. [Configuring GitHub Pages for the documentation]({{page.starter_repo}}/tree/main#configuring-github-pages-for-the-documentation)
+   - You already did this in Step 2.2, so there is nothing more to do for this one.
 2. [Getting Started on localhost]({{page.starter_repo}}/tree/main#getting-started-on-localhost), which includes:
-   - Setting up Google OAuth credentials
+   - Setting up Google OAuth credentials (this is where you'll need the address that you wrote down above)
    - Entering those credential in the `.env` file
+
+**Where to stop, and where to come back to:** for now, do only the parts that are about `localhost`.  Stop when you get to either of these headings:
+
+* `Getting Started on Dokku` in the `README.md`
+* `Configuring dokku apps for OAuth` in `docs/oauth.md`
+
+When you get there, come back to this page and continue from here.  We'll get to Dokku in Step 4.
 
 Before you run any `mvn` commands, make sure your terminal is using the Java version this course requires,
 Java {{site.java_version}} (the SDKMAN distribution <tt>{{site.jdk_distribution}}</tt>), as described in the
@@ -326,12 +363,16 @@ The steps to get your app up and running on Dokku are documented here:
 
 * <https://ucsb-cs156.github.io/topics/dokku/deploying_an_app.html>
 
+Wherever those instructions say <tt><i>appname</i></tt>, use <tt>{{page.title}}-<i>yourGithubId</i></tt>, the name that you decided on in Step 3.
+
+The `Getting Started on Dokku` section of your `README.md` links to [`docs/dokku.md`]({{page.starter_repo}}/blob/main/docs/dokku.md), which has the commands for these same steps already written out for this app (the same list is repeated at the end of `docs/oauth.md`).  Follow whichever version you find easier, but you only need to do the steps once.
+
 Note that there are are *more steps* than in the previous labs, since this app is more complex:
 * It requires configuration variables
 * It requires a Postgres database
 * It requires a special `dokku git` setting (to keep the `.git` directory)
   
-Once you've followed these instructions, try logging in to your app.  It should be available at this url:
+Once you've followed these instructions, **come back to this page**, and try logging in to your app.  It should be available at the address that you decided on in Step 3:
 
 <tt>https://{{page.title}}-<i>yourGithubId</i>.dokku-<i>xx</i>.cs.ucsb.edu</tt>
 
@@ -355,6 +396,8 @@ puncutation and collection of fields should be the same).
 "locale":null,"hostedDomain":"ucsb.edu","admin":true}] 
 ```
 
+If all of that works, you are almost done, but not quite: you still need to do Step 5 and Step 6 below before your work can be graded.
+
 
 ### What if it doesn't work?
 
@@ -368,20 +411,38 @@ If it doesn't work:
 
 ## Step 5: Add link to running app to your README.md file
 
-At the top of your README.md, you'll find this:
+**Don't skip this step, even if your app is working perfectly on Dokku.**  The Gradescope autograder doesn't know where your app is running; it finds out by reading the link in the `README.md` file in your repo.  If your link isn't there, the autograder can't find your app, so it can't check your deployment, your database, your OAuth setup or your `ADMIN_EMAILS`, even if every one of those is set up correctly.
+
+At the top of your README.md, you'll find this (the link to the example app in your `README.md` may differ a little from the one in this picture):
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/1119017/235758700-20b3d8cf-d0dc-4182-8e6d-5e6ef551956a.png">
 
-Follow these instructions; i.e. put in the link to your running app on Dokku, and
-remove the comment so that afterwards it looks something like this (but with your actual Dokku link,
+Follow these instructions; i.e.
+
+1. In the line that starts with `Running at:` (the one *below* the `TODO` box, not the example inside it), replace the link to the example app with the link to your own running app on Dokku.  This is the address that you decided on in Step 3:
+
+   <tt>Running at: &lt;https://{{page.title}}-<i>yourGithubId</i>.dokku-<i>xx</i>.cs.ucsb.edu&gt;</tt>
+
+   Use the `https` link, not the `http` link, and leave the rest of the line (the `Running at:` and the `<` and `>` around the link) the way it is.
+2. Remove the entire `TODO` box, including the example link inside it, which is not a link to your app.
+3. Commit the change, and push it to the `main` branch of your repo on GitHub (replace `xy` with your initials):
+
+   ```
+   git add README.md
+   git commit -m "xy - add link to running app to README.md"
+   git push origin main
+   ```
+
+Afterwards it should look something like this (but with your actual Dokku link,
 not the example value shown here).
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/1119017/235759017-e48fdcf6-abb7-40e7-8ae8-71173113d4cd.png">
 
+To check your work, go to the main page for your repo on GitHub (<tt>https://github.com/{{page.course_org_name}}/{{page.title}}-<i>yourGithubId</i></tt>), and click on the link in the `README.md` that is shown there.  It should take you to *your own* running app.  If it does, you are ready for Step 6.
 
 ## Step 6: Submit on Gradescope
 
-Submit on Gradescope to check that you have completed all of the necessary steps.
+Submit on Gradescope to check that you have completed all of the necessary steps.  Be sure that the change to your `README.md` from Step 5 has been pushed to the `main` branch of your repo on GitHub before you submit.
 
 Gradescope will check for the following:
 
@@ -398,6 +459,19 @@ Gradescope will check for the following:
 * `ADMIN_EMAILS` should be configured correctly on Dokku (up to -10 points deduction if it isn't).
 * There should *not* be a `.env` file commited to your repo (up to -10 points deduction if you did).
 * You should *not* have deleted the `.env.SAMPLE` file from your repo (up to -10 points deduction if you didn't.)
+
+### Lost points? Check the link in your README.md first
+
+The autograder uses the link that it finds in your `README.md` (see Step 5) to locate your running app.  That means that each of these checks depends on the first item in the list above (`Deployment link found in README.md`):
+
+* Student deployment link is reachable with a 200 code
+* Database is set up correctly
+* OAuth2 credentials are set up correctly
+* `ADMIN_EMAILS` is configured correctly on Dokku
+
+If the link in your `README.md` is missing, or is not the link to your own running app, these can't be checked at all, and you won't get credit for them *even if all of them are set up correctly on Dokku*.  In that case, the feedback may look as if something is wrong with your database, your OAuth credentials or your `ADMIN_EMAILS`, when the real problem is the link.
+
+So if you lose points on more than one of these items, then before you change anything on Dokku, go back to Step 5, check the link in the `README.md` on the `main` branch of your repo on GitHub, fix it if necessary, and submit again.
   
 ## Instructor Resources
 
@@ -408,6 +482,7 @@ Click the triangle for a list of tasks the instructor should do prior releasing 
 
 * Create {{page.title}} repos 
 * Set up starter code in the course organization, and update links
+* Check that Steps 3 through 6 still match the starter code and the autograder.  They refer by name to headings in the starter's `README.md` (`Getting Started on Dokku`) and `docs/oauth.md` (`Configuring dokku apps for OAuth`), to the `Running at:` line and `TODO` box at the top of the `README.md`, and to the items that the autograder checks.
 * Create a Gradescope assignment for {{page.title}}
 * Make sure the app <{{page.example_running_app}}> is up and running, and is sync'd with the starter code:
 
