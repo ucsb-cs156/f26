@@ -25,6 +25,7 @@ nav_order: 600
   tt {white-space: pre;}
   code {white-space: pre; font-size: 80%}
   pre {white-space: pre; font-size: 80%}
+  :not(pre) > code, tt {white-space: pre-wrap;}
 </style>
 
 {% include drop_down_style.html %}

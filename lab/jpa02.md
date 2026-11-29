@@ -19,6 +19,7 @@ install_check: https://ucsb-cs156.github.io/f26/info/install_check.html
 <style>
  code {white-space: pre;}
  tt {white-space: pre;}
+  :not(pre) > code, tt {white-space: pre-wrap;}
 </style>
 
 

@@ -32,6 +32,7 @@ project_title: team01
   tt {white-space: pre; font-size: 80%;}
   code {white-space: pre}
   pre {white-space: pre}
+  :not(pre) > code, tt {white-space: pre-wrap;}
 </style>
 
 {% include drop_down_style.html %}
