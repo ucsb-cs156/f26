@@ -535,6 +535,8 @@ Then the following will create PRs for each from the remotes main branch:
 
 ```
 make_team_pr() {
+  local -
+  set -x
   local proj="$1"; local qxx="$2"; shift; shift; local teams=("$@")
   gh repo set-default https://github.com/ucsb-cs156/proj-${proj}      
   for t in "${teams[@]}"; do
