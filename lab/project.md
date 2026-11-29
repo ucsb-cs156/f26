@@ -543,11 +543,11 @@ make_team_pr() {
     get checkout -b ${qxx}-${t}
     git reset --hard ${qxx}-${t}/main
     git push origin ${qxx}-${t}
-    gh pr create --head f26-06 --base main \                                                
-        --title "F26 $T" \
-        --body "This draft PR has all of the work from the f26-$T team. 
+    gh pr create --head ${qxx}-${t} --base main \                                                
+        --title "${qxx} $t" \
+        --body "This draft PR has all of the work from the ${qxx}-${t} team. 
 
-The f26-$T branch here is a copy of the main branch from https://github.com/ucsb-cs156-f26/proj-$P-f26-$T"
+The ${qxx}-$t branch here is a copy of the main branch from https://github.com/ucsb-cs156-${qxx}/proj-${proj}-${qxx}-${t}"
   done
 }
 make_team_pr courses f26 01 02 03 04
