@@ -500,5 +500,56 @@ ripve3-zfs/subvol-3243-disk-0              8388608    3295488    5093120  40% /
 pconrad@csilvm-01:~/github/ucsb-cs156-m23/dokku-scripts$ 
 ```
 
+## End Game
+
+This section describes what happens at the very end of the quarter to wrap things up.
+
+### Draft PR for each team
+
+After all PRs are merged or closed (or at least almost all), you can make a draft PR for each team.
+
+You do this by putting yourself in the directory for a clone of one of the main repos, for example:
+
+```
+mkdir -p ~/github/ucsb-cs156-f26
+cd ~/github/ucsb-cs156-f26
+git clone git@github.com:ucsb-cs156/proj-courses.git
+cd proj-courses
+```
+
+Then, the following function will set up remotes for each of the teams:
+
+```
+git_remote_add() {
+  local proj="$1"; shift; local qxx="$2"; shift local teams=("$@")
+  for t in "${teams[@]}"; do
+    git remote add $qxx-$t git@github.com:ucsb-cs156-${qxx}/proj-${proj}-${qxx}-${t}.git
+  done
+}
+
+git_remote_add courses f26 01 02 03 04
+```
+
+Then the following will create PRs for each from the remotes main branch:
+
+```
+make_team_pr() {
+  local proj="$1"; shift; local qxx="$2"; shift local teams=("$@")
+  gh repo set-default https://github.com/ucsb-cs156/proj-${proj}      
+  for t in "${teams[@]}"; do
+    git fetch origin; git checkout main; git pull origin main
+    git fetch ${qxx}-${t} main
+    get checkout -b ${qxx}-${t}
+    git reset --hard ${qxx}-${t}/main
+    git push origin ${qxx}-${t}
+    gh pr create --head f26-06 --base main \                                                
+        --title "F26 $T" \
+        --body "This draft PR has all of the work from the f26-$T team. 
+
+The f26-$T branch here is a copy of the main branch from https://github.com/ucsb-cs156-f26/proj-$P-f26-$T"
+  done
+make_team_pr courses f26 01 02 03 04
+```
+
 
 </details>
