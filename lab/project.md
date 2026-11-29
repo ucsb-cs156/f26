@@ -521,7 +521,7 @@ Then, the following function will set up remotes for each of the teams:
 
 ```
 git_remote_add() {
-  local proj="$1"; shift; local qxx="$2"; shift local teams=("$@")
+  local proj="$1"; shift; local qxx="$2"; shift; local teams=("$@")
   for t in "${teams[@]}"; do
     git remote add $qxx-$t git@github.com:ucsb-cs156-${qxx}/proj-${proj}-${qxx}-${t}.git
   done
@@ -534,7 +534,7 @@ Then the following will create PRs for each from the remotes main branch:
 
 ```
 make_team_pr() {
-  local proj="$1"; shift; local qxx="$2"; shift local teams=("$@")
+  local proj="$1"; shift; local qxx="$2"; shift; local teams=("$@")
   gh repo set-default https://github.com/ucsb-cs156/proj-${proj}      
   for t in "${teams[@]}"; do
     git fetch origin; git checkout main; git pull origin main
