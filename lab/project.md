@@ -525,6 +525,7 @@ git_remote_add() {
   for t in "${teams[@]}"; do
     git remote add ${qxx}-${t} git@github.com:ucsb-cs156-${qxx}/proj-${proj}-${qxx}-${t}.git
   done
+  git remote -v | grep ${qxx}
 }
 
 git_remote_add courses f26 01 02 03 04
