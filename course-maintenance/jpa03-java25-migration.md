@@ -163,3 +163,44 @@ For JPA04 / team01, repeat this pattern. Those starters add a React frontend
 (Node/npm via `frontend-maven-plugin`, Storybook, Stryker, Chromatic), so also
 audit `frontend/package.json` engines, `.nvmrc`, `node_lts` / `npm_lts` in
 `f26/_config.yml`, the frontend workflows, and the Dockerfile's Node install.
+
+## November 2026: instruction clarity (f26#15)
+
+[f26#15](https://github.com/ucsb-cs156/f26/issues/15) asked for three things:
+make it clear that the README link is what the autograder picks up (and say
+where to go back to after reading the README), have the autograder feedback
+say which items depend on that link, and decide on the Dokku app name before
+the OAuth setup needs it. It touches three of the four surfaces, but
+[f26#24](https://github.com/ucsb-cs156/f26/pull/24) could only change this
+repo, so the starter and autograder parts are still open:
+
+1. **Instructions (done, f26#24):** `lab/jpa03.md`
+   - Step 3 now starts by having the student decide on the Dokku app name and
+     address, because `topics/oauth/oauth_google_setup.md` asks for the Dokku
+     redirect URI long before `dokku apps:create`.
+   - Step 3 says where to stop in the starter docs and come back to the lab
+     page, and Step 4 says that `docs/dokku.md`, the end of `docs/oauth.md`
+     and `topics/dokku/deploying_an_app.md` are the same steps. The page now
+     names two starter headings, `Getting Started on Dokku` (`README.md`) and
+     `Configuring dokku apps for OAuth` (`docs/oauth.md`), and the
+     `Running at:` line and `TODO` box at the top of the `README.md`. If the
+     starter changes any of these, update Steps 3 to 5 to match (there is a
+     reminder in the page's Instructor Resources list).
+   - Steps 5 and 6 explain that the autograder finds the app through the
+     README link, and that the reachable / database / OAuth / `ADMIN_EMAILS`
+     checks cannot run without it.
+2. **Starter (not done):** `ucsb-cs156-f26/STARTER-jpa03`. Neither
+   `README.md` nor `docs/dokku.md` sends the student back to the lab page, so
+   it is easy to finish the deployment and never do Step 5 (the README link).
+   `docs/oauth.md` also repeats the seven Dokku steps of `docs/dokku.md`
+   under `Configuring dokku apps for OAuth`; a link to `docs/dokku.md` would
+   do.
+3. **Autograder (not done):** `ucsb-cs156/jpa03-autograder`. The feedback for
+   the database, OAuth and admin emails items should say that they depend on
+   the deployment link in `README.md`, so that a missing link is not reported
+   as a database or OAuth problem.
+
+Not verified in this wave: the list of Gradescope checks and points in Step 6
+of `lab/jpa03.md` against the autograder. The page still says `ADMIN_EMAILS`
+is checked outside of Gradescope, while f26#15 describes an admin emails item
+in the autograder; reconcile the two when the autograder feedback is changed.
