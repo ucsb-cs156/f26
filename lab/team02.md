@@ -15,7 +15,6 @@ ready: true
 starter: https://github.com/ucsb-cs156-f26/STARTER-team02
 deployment: https://team02.dokku-00.cs.ucsb.edu/
 storybook: https://ucsb-cs156-f26.github.io/STARTER-team02/chromatic
-canvas: https://ucsb.instructure.com/courses/32781/assignments/455944
 ---
 
 <style>
@@ -34,7 +33,7 @@ Front matter is not Liquid-processed, so the value is captured here instead.
 {% include drop_down_style.html %}
 
 
-Canvas link: <{{page.canvas}}>
+For due date: see the {{page.title}} entry on Gradescope.
 
 {% include drop_down_style.html %}
 
@@ -393,7 +392,7 @@ The issues on your Kanban board can be grouped as follows:
   - Set up Team prod deployment
   - Set up Team qa deployment
   - Adjust links in README.md (links to prod and qa deployments, etc.)
-  - Submit for grading on Canvas (on behalf of team)
+  - Submit for grading on Gradescope (one submission on behalf of the team, with all team members added to it)
 
 * Database Table Scope issues (48 issues, 8 per table): These are repeated for each database table
   - Backend Controller and Tests (copying from {{page.prev_assignment}})
@@ -503,7 +502,15 @@ If you need additional guidance, ask on the {% include slack.html channel="help-
 
 # When you are done
 
-When all branches are merged to main, all tasks on Kanban board in the done column, please submit on Canvas as you did for {{page.prev_assignment}}.  
+When all branches are merged to main, and all tasks on the Kanban board are in the done column, please submit on Gradescope, as you did for {{page.prev_assignment}}.  Submission for {{page.title}} is on Gradescope, not on Canvas.
+
+You submit {{page.title}} once for the whole team, not once per person:
+
+1. One team member creates a submission for {{page.title}} on Gradescope.
+2. That team member then adds **all** of the other team members to that submission.  Anyone who isn't added to the submission won't get credit for it.
+3. Each team member should then check that the submission shows up in their own Gradescope account.  If you don't see it, you haven't been added yet; ask the team member who submitted to add you.
+
+If your team submits again later, check that all of the team members are still listed on the new submission.
 
 ## Videos
 
@@ -563,7 +570,7 @@ Before releasing this lab to students, be sure the following tasks are done:
   * team access admin
   * signed commits
 * Set the organization-level variables `TEAM02_START_DATE` and `TEAM02_END_DATE` (at <https://github.com/organizations/{{page.github_org}}/settings/variables/actions>).  Workflow 82 (the Kanban/Slack update) is now a central workflow that reads these variables, rather than having the dates edited in the workflow file itself.
-* Make sure the autograder for {{page.title}} is setup on Gradescope.
+* Make sure the autograder for {{page.title}} is setup on Gradescope, and that the assignment allows group submissions (students are told to make one submission per team, and add all of their team members to it).
 * Create projects for all of the groups. The best way is to create a Template that
   has precisely the setup you want (i.e. the columns, etc.) and then manually create the
   team kanban boards.  There is not yet an API that will create the project with a precise
