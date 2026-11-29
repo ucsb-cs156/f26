@@ -549,6 +549,7 @@ make_team_pr() {
 
 The f26-$T branch here is a copy of the main branch from https://github.com/ucsb-cs156-f26/proj-$P-f26-$T"
   done
+}
 make_team_pr courses f26 01 02 03 04
 ```
 
