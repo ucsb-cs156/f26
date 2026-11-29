@@ -545,7 +545,7 @@ make_team_pr() {
     git checkout -b ${qxx}-${t}
     git reset --hard ${qxx}-${t}/main
     git push origin ${qxx}-${t}
-    gh pr create --head ${qxx}-${t} --base main \                                                
+    gh pr create --head ${qxx}-${t} --base main \    
         --title "${qxx} $t" \
         --body "This draft PR has all of the work from the ${qxx}-${t} team. 
 
