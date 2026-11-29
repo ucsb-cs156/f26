@@ -22,6 +22,7 @@ canvas: https://ucsb.instructure.com/courses/32781/assignments/455944
   tt {white-space: pre;}
   code {white-space: pre; font-size: 80%}
   pre {white-space: pre; font-size: 80%}
+  :not(pre) > code, tt {white-space: pre-wrap;}
 </style>
 
 {% comment %}
