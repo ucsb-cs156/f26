@@ -556,6 +556,7 @@ make_team_pr courses f26 01 02 03 04
 To maintain these branches as/when the student repos have more work (e.g. adding release notes, hot fixes for bugs, etc.),
 use this function:
 
+```
 update_team_pr() {
   local proj="$1"; local qxx="$2"; shift; shift; local teams=("$@")
   for t in "${teams[@]}"; do
