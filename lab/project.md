@@ -581,10 +581,21 @@ Then, use this command to set up all of the correct SOURCE_REPO urls:
 set_source_repo() {
  local proj="$1"; local qxx="$2"; shift; shift; local teams=("$@")
  for t in "${teams[@]}"; do
-   ssh "dokku-$t.cs.ucsb.edu" dokku config:set courses SOURCE_REPO="https://github.com/ucsb-cs156-f26/proj-${p}-${qxx}-${t}"
+   ssh "dokku-$t.cs.ucsb.edu" dokku config:set "${p}" SOURCE_REPO="https://github.com/ucsb-cs156-f26/proj-${p}-${qxx}-${t}"
+   ssh "dokku-$t.cs.ucsb.edu" dokku config:set "${p}-qa" SOURCE_REPO="https://github.com/ucsb-cs156-f26/proj-${p}-${qxx}-${t}"
  done
 }
 set_source_repo courses f26 01 02 03 04
 ```
 
+Then sync from main 
+
+sync_from_main() {
+ local proj="$1"; local qxx="$2"; shift; shift; local teams=("$@")
+ for t in "${teams[@]}"; do
+   ssh "dokku-$t.cs.ucsb.edu" dokku git:sync "https://github.com/ucsb-cs156-${qxx}/proj-${p}-${qxx}-${t}" main --build
+   ssh "dokku-$t.cs.ucsb.edu" dokku git:sync "https://github.com/ucsb-cs156-${qxx}/proj-${p}-${qxx}-${t}" main --build
+ done
+}
+sync_from_main courses f26 01 02 03 04
 </details>
