@@ -43,7 +43,7 @@ Open *two separate terminal windows*, each of which has the directory where you 
 
 A window will pop up with the frontend running on port 3000, but this is not the address you want.  You'll see this in the browser:
 
-<img width="489" height="61" alt="image" src="https://github.com/user-attachments/assets/ab305d5e-339a-4c77-b9b9-08e1e589210c" />
+<img width="489" height="61" alt="Yellow banner labeled 'Warning' that reads 'Running on http://localhost:3000/ with no backend. You probably want http://localhost:8080 instead.', where http://localhost:8080 is a link" src="https://github.com/user-attachments/assets/ab305d5e-339a-4c77-b9b9-08e1e589210c" />
 
 Click on the link to <http://localhost:8080>, and you should see the app running.
 

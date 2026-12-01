@@ -173,7 +173,7 @@ This is currently an empty private repo.  In the next step, we'll clone this emp
 2. Now, go to the `github.com` web page, and find your `jpa00-userid` repo. The page should look something like this:
 
 
-   <img width="513" alt="jpa00-cgaucho-50" src="https://user-images.githubusercontent.com/1119017/230218643-28916fd4-42ac-4be7-80e6-5b517ac6654e.png">
+   <img width="513" alt="Empty GitHub repo jpa00-cgaucho with the 'Quick setup' box; arrows point to the SSH button and to the copy icon at the right end of the URL field" src="https://user-images.githubusercontent.com/1119017/230218643-28916fd4-42ac-4be7-80e6-5b517ac6654e.png">
 
    You should see a button for `SSH`;
    select that button.  Then there is a button to copy the URL shown;
@@ -255,7 +255,7 @@ Now, we are going to add a second remote.  This remote will use the URL for the 
 The image below shows how to copy that URL: (1) Click the green `Code` button.  (2) Select `SSH` to choose that as the network protocol for the URL (3) Click the icon to copy the URL to your clipboard.
 
 
-<img width="192" alt="starter-ssh-url-50" src="https://user-images.githubusercontent.com/1119017/229932825-e2ce51b9-acc3-4b45-b314-50174a211d26.png">
+<img width="192" alt="GitHub Code dropdown with numbered arrows: (1) the green 'Code' button, (2) the 'SSH' tab, (3) the copy icon beside the URL field" src="https://user-images.githubusercontent.com/1119017/229932825-e2ce51b9-acc3-4b45-b314-50174a211d26.png">
 
 
 Then, use this command to add a remote called `starter` for the starter code repo:
@@ -414,17 +414,17 @@ Look for the gear icon in upper right to take you to the settings screen.
 Click on the tool icon, and it should take you to a screen like this—you are looking for the SSH Keys menu item on the left:
 
 <div style='border:1px solid black;' markdown="1">
-<img src="http://i.imgur.com/xXESmRI.png" alt="ssh" />
+<img src="http://i.imgur.com/xXESmRI.png" alt="GitHub settings menu on the left side of the page, with a red arrow pointing to the 'SSH Keys' item" />
 </div>
 
 Click on that, and you'll be taken to this screen, where you can upload a new public key:
 
 <div style='border:1px solid black;' markdown="1">
-<img src="http://i.imgur.com/z8blAzI.png" alt="ssh" />
+<img src="http://i.imgur.com/z8blAzI.png" alt="'SSH Keys' section of GitHub settings, with a red arrow pointing to the 'Add SSH key' button at its top right" />
 </div>
 
 Select "Signing Key"
-![image](https://github.com/user-attachments/assets/0dad096a-d717-41fb-ad7b-54b4ef31eaa8)
+!['Key type' dropdown open, showing 'Authentication Key' and 'Signing Key', with a red arrow pointing to 'Signing Key'](https://github.com/user-attachments/assets/0dad096a-d717-41fb-ad7b-54b4ef31eaa8)
 
 Paste the key you copied into the key field.
 
@@ -494,7 +494,7 @@ To submit your work, you should be able to click on the GitHub link in Gradescop
 
 After you submit, it will take some time for Gradescope to process your submission. Once it's processed, you should see output similar to this:
 
-<img width="530" height="137" alt="image" src="https://github.com/user-attachments/assets/b239cd62-171a-46c5-8351-a30806875825" />
+<img width="530" height="137" alt="Gradescope test result headed 'Hello World (0/100)' with a FAILED/ABORTED AssertionFailedError: expected 'Hello, World!' but was 'This is the wrong output!'" src="https://github.com/user-attachments/assets/b239cd62-171a-46c5-8351-a30806875825" />
 
 
 The most important part is this:
@@ -586,7 +586,7 @@ git log --show-signature
 
 You should see that your commits are signed; something like this:
 
-<img width="1071" alt="image" src="https://github.com/user-attachments/assets/1ceac976-5ee9-4091-971a-c10475b0816e" />
+<img width="1071" alt="Terminal output of git log --show-signature: below the commit line, a line reads Good 'git' signature for an email address with ED25519 key and a SHA256 fingerprint, then the Author and Date lines and the commit message" src="https://github.com/user-attachments/assets/1ceac976-5ee9-4091-971a-c10475b0816e" />
 
 You can type `q` to get out of the `git log` command and return to the terminal shell prompt.
 
@@ -621,7 +621,7 @@ We may include details about configuring your VSCode installation for Github Cop
 * Set up autograder on Gradescope
 * Create jpa00 student repos (student access is admin, visibility is public, and required signed keys is enabled).
 
-  <img width="398" height="363" alt="image" src="https://github.com/user-attachments/assets/da44c065-5ccb-45da-92d4-5d7c67093e89" />
+  <img width="398" height="363" alt="Settings form with 'Repository Prefix' set to jpa00, 'Private Repositories?' off, 'Student Permissions' set to Admin, 'Require Signed Commits?' on, 'Create Repositories for' set to Students and Staff, and an 'Update' button" src="https://github.com/user-attachments/assets/da44c065-5ccb-45da-92d4-5d7c67093e89" />
 
 * Test that you can submit on Gradescope. You may have to do the step where you authorize Gradescope to access the Github organization. [This may help](https://ucsb-cs156.github.io/topics/gradescope/gradescope_organization_access.html)
 

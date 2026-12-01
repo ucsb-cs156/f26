@@ -602,12 +602,12 @@ The next step was probably already done for an earlier assignment, but just in c
 
   This is needed so that the github actions scripts have write access to the directory.
 
-  <img width="943" alt="image" src="https://github.com/ucsb-cs156/f23/assets/1119017/de8c9efe-7bcd-48a1-97d5-0c0aa68a68db">
+  <img width="943" alt="Workflow permissions settings with 'Read and write permissions' selected and the 'Allow GitHub Actions to create and approve pull requests' checkbox unchecked" src="https://github.com/ucsb-cs156/f23/assets/1119017/de8c9efe-7bcd-48a1-97d5-0c0aa68a68db">
 
 
   This setting is probabaly also a good idea:
 
-  <img width="972" alt="image" src="https://github.com/ucsb-cs156/f23/assets/1119017/99fead23-d9d0-4373-a435-466c5ef9e752">
+  <img width="972" alt="'Fork pull request workflows from outside collaborators' settings with 'Require approval for all outside collaborators' selected" src="https://github.com/ucsb-cs156/f23/assets/1119017/99fead23-d9d0-4373-a435-466c5ef9e752">
 
 
 * Check the links at the top of this assignment file.  You will likely need to update the hardcoded projects numbers for the Kanban boards.  You will also need to run workflow 02 for each of the repos to setup the Github pages sites, and then set up the github pages sites.

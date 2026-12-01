@@ -25,8 +25,8 @@ every class will start with a standup meeting.
 
 1. Then, please take a moment to make a *standup post* on your *official slack team channel*   The post can just be something like this:
 
-   <img width="622" alt="image" src="https://github.com/user-attachments/assets/30bf064b-3537-48eb-85a9-5c5e8c5d5b03">
-   <img width="526" alt="image" src="https://github.com/user-attachments/assets/b7479cf0-947b-423c-8e67-2a09041145ea">
+   <img width="622" alt="Slack post reading 'Standup:' with three bullets: 'Working on team01; first PR (creating db tables) ready for review', 'Working on setting up dokku dev instance, then will work on GET/POST.', 'No blockers'" src="https://github.com/user-attachments/assets/30bf064b-3537-48eb-85a9-5c5e8c5d5b03">
+   <img width="526" alt="Slack post with three bullets: 'working on team01, pushed the code to github', 'setting up dokku dev instance, then will work on get/post', 'no blockers'" src="https://github.com/user-attachments/assets/b7479cf0-947b-423c-8e67-2a09041145ea">
 
 
    The three questions are:

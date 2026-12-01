@@ -313,7 +313,7 @@ When you have a running web app on Dokku, make a submission on Gradescope here:
 * Set up autograder on Gradescope
 * Create jpa01 student repos (student access is admin, visibility is public, and required signed keys is enabled).
 
-  <img width="393" height="349" alt="image" src="https://github.com/user-attachments/assets/5bccf104-704a-497c-9c82-4321d69f2c14" />
+  <img width="393" height="349" alt="Form with 'Repository Prefix' set to 'jpa01', the 'Private Repositories?' switch on, 'Student Permissions' set to 'Admin', the 'Require Signed Commits?' switch on, 'Create Repositories for' set to 'Students and Staff', and an 'Update' button" src="https://github.com/user-attachments/assets/5bccf104-704a-497c-9c82-4321d69f2c14" />
 
 * Test that you can submit on Gradescope. You may have to do the step where you authorize Gradescope to access the Github organization. [This may help](https://ucsb-cs156.github.io/topics/gradescope/gradescope_organization_access.html)
 
