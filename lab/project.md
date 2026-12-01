@@ -571,4 +571,20 @@ update_team_pr() {
 update_team_pr courses f26 01 02 03 04
 ```
 
+## Updating Dokkus
+
+Establish an ssh session somewhere that you can ssh to the dokku machines; either on csil, or dokku-00.
+
+Then, use this command to set up all of the correct SOURCE_REPO urls:
+
+```
+set_source_repo() {
+ local proj="$1"; local qxx="$2"; shift; shift; local teams=("$@")
+ for t in "${teams[@]}"; do
+   ssh "dokku-$t.cs.ucsb.edu" dokku config:set courses SOURCE_REPO="https://github.com/ucsb-cs156-f26/proj-${p}-${qxx}-${t}"
+ done
+}
+set_source_repo courses f26 01 02 03 04
+```
+
 </details>
