@@ -255,7 +255,7 @@ ssh username@dokku-xx.cs.ucsb.edu
 
 <details markdown="1">
 <summary markdown="1">
-Click the triangle for a list of teams and dokku hostnames
+List of teams and dokku hostnames
 </summary>
 {% include dokkus.md %}
 </details>
@@ -424,7 +424,11 @@ In any case, once you open it, it should look like this:
 
 ![image](https://github.com/user-attachments/assets/2614fb23-f396-45d3-b0ff-a9dd6bd4c258)
 
-Look over the report, and look for the red.  These are parts of the code that were not touched when you ran `mvn test`.
+Look over the report.  The red part of each bar marks code that was not touched when you ran `mvn test`.
+
+You don't need to see the colors to find those gaps, because the report also gives them as numbers:
+* Each `Cov.` column gives the percentage that was covered.  Anything less than 100% means that some code was not run by any test.
+* The `Missed` column to the left of the `Lines` column gives the number of lines that were not run by any test.
 
 Let's zoom in on this part:
 ![image](https://github.com/user-attachments/assets/7970f262-6106-43a9-a677-607258b3e3a0)
@@ -456,12 +460,14 @@ Clicking on any of these three links takes us to a page with the source code, ma
 ![image](https://github.com/user-attachments/assets/9d126368-40b2-48bd-b210-1f3212aeebcf)
 
 A few things to notice:
-* The green on lines 60-61 shows that the `setMembers` method is fully covered by tests (this is also true of all the methods and constructors earlier in the file; scroll up to verify)
-* The mix of yellow, red and green in the `equals` method shows that some parts are covered by tests, but others are not.
-  * Green means completely covered (the whole line was run by at least one test)
-  * Red means not covered at all (none of this line was run during any test)
-  * Yellow means partial branch coverage (some part of this line was run by at least one test, but at least part of this line was *not* run by *any* test).
-* The solid red in the remaining two methods shows they are not covered by tests *at all*.
+* Lines 60-61 are the `setMembers` method, which is fully covered by tests; jacoco shows this by highlighting those lines in green (this is also true of all the methods and constructors earlier in the file; scroll up to verify)
+* The `equals` method (lines 69-78) is highlighted in a mix of yellow, red and green, which shows that some parts are covered by tests, but others are not.
+  * Green means completely covered (the whole line was run by at least one test).  In the screenshot, line 76 is green.
+  * Red means not covered at all (none of this line was run during any test).  In the screenshot, lines 71 and 74 are red.
+  * Yellow means partial branch coverage (some part of this line was run by at least one test, but at least part of this line was *not* run by *any* test).  In the screenshot, lines 70, 73 and 77 are yellow.
+* The remaining two methods, `toString` (line 85) and `hashCode` (line 93), are highlighted in solid red, which shows they are not covered by tests *at all*.
+
+If you can't tell these colors apart in your own report, go back to the previous page (the one with the statistics for individual constructors and methods).  It gives the same information as numbers: a method with less than 100% in its `Cov.` column has code that was not run by any test, and the `Missed` column to the left of the `Lines` column is the number of that method's lines that were not run.
   
 One note, especially for *red/green colorblind folks*, but really for everyone: `jacoco` here is violating an important priciple of accessiblity (sometimes abbreviated as [a11y](https://www.a11yproject.com/): don't depend solely on color (especially red/green) to indicate something in a user interface.   It's a [known issue with jacoco](https://github.com/jacoco/jacoco/issues/144); after the course is done, if you feel confident, you might submit a pull request to try to address it.  The link also has some suggested work arounds if it's a problem for you.
 

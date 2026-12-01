@@ -73,7 +73,7 @@ Start by going into the directory where you cloned your {{page.repo_to_work_in}}
 
 <details markdown="1">
 <summary>
-Click triangle for links to the repos:  
+Links to the repos
 </summary>
 
 | Repo | Kanban Board | GH Pages | Dokku | Dokku QA | Slack |
@@ -132,8 +132,8 @@ Still working in your {{page.repo_to_work_in}} repo, you are going to create an 
 
 Before you begin working on the integration and end-to-end tests for the code you wrote in team02 and {{page.repo_to_work_in}}, you'll need to know how to run the tests that already exist in the codebase.
 
-The starter code contains a number of Java test files, under the `integration` and `web` directories. These files use a couple of new tools that are explained in the testing pyramid article
- [here](https://ucsb-cs156.github.io/topics/testing/testing_pyramid.html). All of the integration and end-to-end tests contain the keyword `IT` which is similar to the keyword `Test` that appears at the end of each unit test file, and we use `Web` to distinguish end-to-end test from integration tests.
+The starter code contains a number of Java test files, under the `integration` and `web` directories. These files use a couple of new tools that are explained in the
+ [testing pyramid article](https://ucsb-cs156.github.io/topics/testing/testing_pyramid.html). All of the integration and end-to-end tests contain the keyword `IT` which is similar to the keyword `Test` that appears at the end of each unit test file, and we use `Web` to distinguish end-to-end test from integration tests.
  
 * The [`RestaurantIT`](https://github.com/ucsb-cs156-{{page.qxx}}/STARTER-{{page.repo_to_work_in}}/blob/main/src/test/java/edu/ucsb/cs156/example/integration/RestaurantIT.java) integration test class which contains the integration tests for the `Restaurants` backend. The structure of these tests are incredibly similar to the structure of the tests in [`RestaurantControllerTests`](https://github.com/ucsb-cs156-{{page.qxx}}/STARTER-{{page.repo_to_work_in}}/blob/main/src/test/java/edu/ucsb/cs156/example/controllers/RestaurantsControllerTests.java), with the difference being that the integration test uses a real `RestaurantRepository` instead of a mocked one.
 

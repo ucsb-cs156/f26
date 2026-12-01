@@ -57,8 +57,7 @@ This ensures you are using the exact Java distribution specified by the course f
 
 <details markdown="1">
 <summary markdown="1">
-If you are curious why we are so picky about Java versions, you can 
-click the triangle to read the details.
+Why we are so picky about Java versions (details, if you are curious)
 </summary>
 
 # Why so picky about the version?
@@ -315,7 +314,7 @@ What we are doing in this step applies to all of your Github work on that machin
 To set your name and email for your whole git installation, run the following commands. The email will need to be one associated with your GitHub Account.
 
 * Replace `"Your Name"` use the name you want to be called in class (e.g. `"Chris Gaucho"`
-* Replace `"email@ucsb.edu"` with an email associated with your GitHub account. This is usually your UCSB email. If you are unsure, please check [here](https://github.com/settings/emails) 
+* Replace `"email@ucsb.edu"` with an email associated with your GitHub account. This is usually your UCSB email. If you are unsure, please check [your email settings on GitHub](https://github.com/settings/emails) 
 
 ```
 git config --global user.name "Your Name"
@@ -438,9 +437,9 @@ the file `pom.xml` is in the current directory.  For best results, you should al
 
 To compile type `mvn compile`.
 
-* If you see the message `The JAVA_HOME environment variable is not defined correctly...` plus a few more lines of output, see [this link](https://ucsb-cs156.github.io/topics/maven/maven_faq.html) for a fix.
+* If you see the message `The JAVA_HOME environment variable is not defined correctly...` plus a few more lines of output, see the [Maven FAQ](https://ucsb-cs156.github.io/topics/maven/maven_faq.html) for a fix.
 * Otherwise, you should see no error messages
-* There may be warning about missing `resources` and `UTF-8 encoding`, but you can safely ignore those for now.  If you are curious, see the the section "Warnings you May be able to Ignore" on [this page](https://ucsb-cs156.github.io/topics/maven/maven_hello_world.html).
+* There may be warning about missing `resources` and `UTF-8 encoding`, but you can safely ignore those for now.  If you are curious, see the section "Warnings you May be able to Ignore" in the [Maven: Hello World](https://ucsb-cs156.github.io/topics/maven/maven_hello_world.html) article.
 
 Then, type `mvn package`. You should see a lot of output, but somewhere in that output, something like this:
 
@@ -613,7 +612,7 @@ We may include details about configuring your VSCode installation for Github Cop
 # Staff Info
 
 <details markdown="1">
-<summary markdown="1">Information in this section is for staff.  You can click on the triangle to see the staff info if you like.
+<summary markdown="1">Information in this section is for staff.  You are welcome to read it if you like.
 </summary>
 
 ## Before this lab
