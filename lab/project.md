@@ -242,7 +242,7 @@ This workflow will do it:
 
 Be careful with the regex:
 
-<img width="335" height="407" alt="image" src="https://github.com/user-attachments/assets/9a873308-e1a1-4bd6-a001-8bfe560dddcc" />
+<img width="335" height="407" alt="Run workflow form with the team-name regex set to f25-0[5678], the assignment name set to 'proj-dining', visibility 'public' and access level 'maintain'" src="https://github.com/user-attachments/assets/9a873308-e1a1-4bd6-a001-8bfe560dddcc" />
 
 ## Setting up Kanban boards
 
@@ -252,16 +252,16 @@ To set up Kanban boards for the legacy code project:
    views you want.  For example, this one: <https://github.com/orgs/ucsb-cs156-f23/projects/28/views/2>
 2. Navigate to the template board so that your screen looks like this:
 
-   <img width="1110" alt="image" src="https://github.com/ucsb-cs156/f23/assets/1119017/876a93c8-3561-4db3-990b-d12b9e37aee4">
+   <img width="1110" alt="GitHub project 'CS156 Template' in the ucsb-cs156-f23 organization, on the Board view, labelled 'Public template', with a green 'Use this template' button at upper right" src="https://github.com/ucsb-cs156/f23/assets/1119017/876a93c8-3561-4db3-990b-d12b9e37aee4">
 
 3. For each team, click the `Use Template` button, and in the box that comes up, paste in the
    name of the repo for which you are creating a Kanban board; for example, pasting in `proj-happycows-f23-5pm-2` as shown here.  Also be sure that the owner is the github org for the course, e.g. `ucsb-cs156-f23`:
 
-   <img width="608" alt="image" src="https://github.com/ucsb-cs156/f23/assets/1119017/7f49f240-f3c2-45b2-bb7d-8e9b0e6683e5">
+   <img width="608" alt="'Use this template' dialog with Owner set to 'ucsb-cs156-f23', New project name set to 'proj-happycows-f23-5pm-2', and a green 'Use template' button" src="https://github.com/ucsb-cs156/f23/assets/1119017/7f49f240-f3c2-45b2-bb7d-8e9b0e6683e5">
 
    A kanban board will be created:
 
-   <img width="663" alt="image" src="https://github.com/ucsb-cs156/f23/assets/1119017/579e7152-e75a-44d9-a7b8-6ea02cf41943">
+   <img width="663" alt="New project page titled 'proj-happycows-f23-5pm-2' on the Board view; the address bar shows it is project 44 in the ucsb-cs156-f23 organization" src="https://github.com/ucsb-cs156/f23/assets/1119017/579e7152-e75a-44d9-a7b8-6ea02cf41943">
 
    Repeat for each team.  To make this efficient, you may find that hitting the back button gets you back to the page where you can click `Use Template`; have the previous project name in your copy/paste buffer so that all you have to do is change the team number.
 
@@ -290,7 +290,7 @@ Each of the starter repos needs the following preparation
 
 Put the github ids of the instructor, TAs and LAs (anyone that can merge into main) into this file:
 
-<img width="1094" alt="image" src="https://github.com/ucsb-cs156/f23/assets/1119017/1225e0ed-016d-45c7-a1ee-37b765b95a91">
+<img width="1094" alt="GitHub editor for the file .github/CODEOWNERS in proj-happycows on the main branch: comment lines listing each staff member and role, then a line with an asterisk followed by seven GitHub usernames, each starting with an at sign" src="https://github.com/ucsb-cs156/f23/assets/1119017/1225e0ed-016d-45c7-a1ee-37b765b95a91">
 
 * <https://github.com/ucsb-cs156/proj-courses/blob/main/.github/CODEOWNERS>
 * <https://github.com/ucsb-cs156/proj-dining/blob/main/.github/CODEOWNERS>
@@ -318,7 +318,7 @@ applied to the issues you want to bulk copy over.
 
 It should look like this:
 
-<img width="1065" alt="image" src="https://github.com/ucsb-cs156/s24/assets/1119017/4882662f-407a-4e8a-9ad5-a40d21957799">
+<img width="1065" alt="'Actions secrets and variables' page with the Variables tab selected, listing one organization variable named QXX with value S24 and visibility 'All repositories'" src="https://github.com/ucsb-cs156/s24/assets/1119017/4882662f-407a-4e8a-9ad5-a40d21957799">
 
 
 # Why we don't create team repos with a fork
@@ -332,11 +332,11 @@ So, instead, we create independent repos in the course organization for the clas
 
 In the Slack workspace, set up channels for each project:
 
-<img width="704" alt="image" src="https://github.com/ucsb-cs156/f23/assets/1119017/9a856d20-24e6-4f8e-b872-a84c2f47655b">
+<img width="704" alt="Slack sidebar with the Channels menu open, 'Create' highlighted, and 'Create channel' highlighted in its submenu" src="https://github.com/ucsb-cs156/f23/assets/1119017/9a856d20-24e6-4f8e-b872-a84c2f47655b">
 
-<img width="562" alt="image" src="https://github.com/ucsb-cs156/f23/assets/1119017/fcb80862-6fce-45f9-9fc2-105598137e5b">
+<img width="562" alt="Slack 'Create a channel' dialog, step 1 of 2, with 'proj-organic' typed in the Name field and a 'Next' button" src="https://github.com/ucsb-cs156/f23/assets/1119017/fcb80862-6fce-45f9-9fc2-105598137e5b">
 
-<img width="559" alt="image" src="https://github.com/ucsb-cs156/f23/assets/1119017/f05d35ae-1ee0-49c0-8863-1024425b8168">
+<img width="559" alt="Slack 'Create a channel' dialog, step 2 of 2, for proj-organic, with Visibility set to 'Public - anyone in ucsb-cs156-f23' and a 'Create' button" src="https://github.com/ucsb-cs156/f23/assets/1119017/f05d35ae-1ee0-49c0-8863-1024425b8168">
 
 You can click "Skip for Now" and add folks to the channels later, or invite the students and staff to add themselves to the channels.
 
@@ -416,7 +416,7 @@ Second, check that workflow 99 has the correct tag in it (near the top).  (We sh
 
 Finally, run workflow 99 to populate the issues list:
 
-<img width="1093" alt="image" src="https://github.com/ucsb-cs156/f23/assets/1119017/3d55bbc8-03e8-43e4-84fb-50d29aa3b989">
+<img width="1093" alt="GitHub Actions page for the workflow '99 - Copy issues from starter repo', with the banner 'Workflow run was successfully requested.', a 'Run workflow' button and one run on main marked 'In progress'" src="https://github.com/ucsb-cs156/f23/assets/1119017/3d55bbc8-03e8-43e4-84fb-50d29aa3b989">
 
 When it finishes, the issues that were tagged with for example `f23` should appear in the issues list.  Student can then add them to the Kanban board as they see fit.
 

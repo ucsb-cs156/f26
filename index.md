@@ -11,7 +11,7 @@ Seating chart and teams: <https://bit.ly/cs156-f26-teams>
 
 Or, this QR code:
 
-<img width="2000" height="2000" alt="cs156-f26-teams-QR-code" src="https://github.com/user-attachments/assets/0eb1e9e3-0b9a-444e-9e9a-47e246f8516e" />
+<img width="2000" height="2000" alt="QR code for the seating chart and teams link, bit.ly/cs156-f26-teams" src="https://github.com/user-attachments/assets/0eb1e9e3-0b9a-444e-9e9a-47e246f8516e" />
 
 On Canvas: <{{site.aux_links["Canvas"]}}>
 
@@ -27,6 +27,13 @@ We are very grateful to [Chromatic](https://www.chromatic.com/) for providing th
 
 ## CS156 tech stack
 
-<img width="704" alt="image" src="https://github.com/user-attachments/assets/85b51c71-eafd-40f8-a745-e71d7fe95316">
+<img width="704" alt="CMPSC 156 Tech Stack diagram: a grid of tool logos for the frontend, backend and database, with GitHub and Dokku as infrastructure. The list below gives the same information." src="https://github.com/user-attachments/assets/85b51c71-eafd-40f8-a745-e71d7fe95316">
 
 Image credit: Andrew Peng, 2024, Edited P. Conrad, 2024 to add Istanbul, Swagger, Storybook, Chromatic.
+
+The diagram shows:
+
+* **Infrastructure:** GitHub and Dokku
+* **Frontend:** React JS and Node, tested with Jest (unit tests), Istanbul (coverage), Stryker (mutation testing), Storybook and Chromatic (visual/interactive testing), and Playwright (end-to-end testing)
+* **Backend:** Spring Boot, tested with JUnit 5 (unit tests), JaCoCo (coverage), pitest (mutation testing), Swagger (visual/interactive testing), and WireMock (end-to-end testing)
+* **Database:** PostgreSQL and H2

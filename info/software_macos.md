@@ -169,7 +169,7 @@ You should already have installed VSCode from the [Software](software.html) page
 2. Access the VS Code Command Palette via `shift + Command + P`.
 3. Type `shell` and two commands should pop up:
 
-   ![image](https://github.com/user-attachments/assets/d0243bbf-c15b-4071-8bf2-4a05d03a4b64)
+   ![VS Code Command Palette with shell typed in the search box and two results: Shell Command: Install 'code' command in PATH, which is highlighted, and Shell Command: Uninstall 'code' command from PATH](https://github.com/user-attachments/assets/d0243bbf-c15b-4071-8bf2-4a05d03a4b64)
 
    Choose `Shell Command: Install 'code' command in PATH` and follow the prompts.
 

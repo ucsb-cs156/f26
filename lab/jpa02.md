@@ -187,7 +187,7 @@ You'll then need to open a browser on the same machine where you are running the
 
 You should see a web app come up that looks like this:
 
-![image](https://github.com/user-attachments/assets/f054ff33-f9a2-4498-bc17-922a435887b8)
+![Browser at localhost:8080 showing the heading 'Greetings from Spring Boot!', the text 'This is a simple example of a Spring Boot application.' and a 'Developer Info' link](https://github.com/user-attachments/assets/f054ff33-f9a2-4498-bc17-922a435887b8)
 
 Note that the web app is only available while you are running the `mvn spring-boot:run` command in the terminal shell.
 * If you terminate that shell by typing `CTRL/C`, then you'll see that the web browser no longer brings up the web app, but instead a message that the page is not reachable.
@@ -197,11 +197,11 @@ Explore the web app a bit, following the instructions in this table.  The box at
 
 | Instructions | Screenshot |
 |--------------|------------|
-| Find the Developer Info link on the home page, and click it.  It should take you to a new page at `/info`)  | ![image](https://github.com/user-attachments/assets/3c260e64-a03a-4f03-b0ac-c9580e693d11) |
-| The page at `/info` should have information about a fictional developer named `Chris G.`, with their github being `cgaucho`, and their team being <tt>{{page.qxx}}-xx</tt>.  Click the `cgaucho` link | ![image](https://github.com/user-attachments/assets/3f6893ee-f09f-4835-b8b0-3fbcb2de01a4) |
-| The `cgaucho` link should take you to the Github profile of github user `cgaucho`.  Click the back button to return to the `/info` page. | ![image](https://github.com/user-attachments/assets/3a7d13b3-9d3e-46d6-b10b-cbd2d129e815) |
-| Now, back on the `/info` page, click the link for <tt>{{page.qxx}}-xx</tt> to go to the `/team` page | ![image](https://github.com/user-attachments/assets/892e630a-a3d1-4c9b-a41e-60b1daeecfd6) |
-| Note that the page at the url `/team` looks different from the rest. This page is not encoded in HTML, but rather in JSON.  The exact format on the screen will depend on your browser, so it may be formatted with indentation, or may just be one big long string. There's a longer discussion of this below. | ![image](https://github.com/user-attachments/assets/a75d4d00-a6f7-4a1c-b879-60df40212f26) |
+| Find the Developer Info link on the home page, and click it.  It should take you to a new page at `/info`)  | ![Home page at localhost:8080 with the 'Developer Info' link below the greeting text](https://github.com/user-attachments/assets/3c260e64-a03a-4f03-b0ac-c9580e693d11) |
+| The page at `/info` should have information about a fictional developer named `Chris G.`, with their github being `cgaucho`, and their team being <tt>{{page.qxx}}-xx</tt>.  Click the `cgaucho` link | ![Page at localhost:8080/info headed 'Developer Info', listing Name: Chris G., Github ID: cgaucho and Team: f24-xx, with cgaucho and f24-xx shown as links](https://github.com/user-attachments/assets/3f6893ee-f09f-4835-b8b0-3fbcb2de01a4) |
+| The `cgaucho` link should take you to the Github profile of github user `cgaucho`.  Click the back button to return to the `/info` page. | ![GitHub profile page at github.com/cgaucho, with the Overview tab selected](https://github.com/user-attachments/assets/3a7d13b3-9d3e-46d6-b10b-cbd2d129e815) |
+| Now, back on the `/info` page, click the link for <tt>{{page.qxx}}-xx</tt> to go to the `/team` page | ![The 'Developer Info' page at localhost:8080/info again, with the Team value f24-xx shown as a link](https://github.com/user-attachments/assets/892e630a-a3d1-4c9b-a41e-60b1daeecfd6) |
+| Note that the page at the url `/team` looks different from the rest. This page is not encoded in HTML, but rather in JSON.  The exact format on the screen will depend on your browser, so it may be formatted with indentation, or may just be one big long string. There's a longer discussion of this below. | ![Page at localhost:8080/team showing indented JSON: name is 'f24-xx' and members is a list of 'Alice', 'Bob', 'Chris G.', 'Danny', 'Eve' and 'Frances'](https://github.com/user-attachments/assets/a75d4d00-a6f7-4a1c-b879-60df40212f26) |
 
 #### Let's talk about this JSON page
 
@@ -310,7 +310,7 @@ pconrad@Phillips-Mac-mini-2 jpa02-pconrad %
 
 Here's what that looks like with screen highlighting:
 
-![image](https://github.com/user-attachments/assets/b55781e5-37b1-4b49-9afb-38a8adfdae70)
+![Terminal output from mvn test, ending with 'Tests run: 7, Failures: 0, Errors: 0, Skipped: 0' and 'BUILD SUCCESS', both in bold green to show that the tests passed](https://github.com/user-attachments/assets/b55781e5-37b1-4b49-9afb-38a8adfdae70)
 
 The most important lines here are these:
 
@@ -330,7 +330,7 @@ that the tests passed.  If one or more did fail, it would look something like th
 
 Or, with screen highlighting:
 
-![image](https://github.com/user-attachments/assets/a84a86a1-a69f-4df4-b531-59985d9fd8dc)
+![Terminal output from a failing test run, with these parts in red to show the failure: DeveloperTest.getName_returns_correct_name:27 expected Phill C. but was Chris G., then 'Tests run: 7, Failures: 1, Errors: 0, Skipped: 0' and 'BUILD FAILURE'](https://github.com/user-attachments/assets/a84a86a1-a69f-4df4-b531-59985d9fd8dc)
 
 The tests are located in the directory `/src/test/java/edu/ucsb/cs156/spring/hello`, in the files listed below (the links take you to the version of the code in the starter repo).  Look them over, and you'll see that there are some `TODO` items 
 marked in comments.  *Later* in this assignment, you'll be addressing those `TODO` items, **but not yet**.   We need a green test suite before we look at this next step.
@@ -422,7 +422,7 @@ The place to look for it is under `target/site/jacoco/index.html`.
 
 In any case, once you open it, it should look like this:
 
-![image](https://github.com/user-attachments/assets/2614fb23-f396-45d3-b0ff-a9dd6bd4c258)
+![JaCoCo report page titled 'hello' with one row, for the package edu.ucsb.cs156.spring.hello: 'Missed Instructions' 21 of 152 with 'Cov.' 86%, 'Missed Branches' 4 of 8 with 'Cov.' 50%, and 4 of 42 lines missed. Each bar is part red (not covered) and part green (covered).](https://github.com/user-attachments/assets/2614fb23-f396-45d3-b0ff-a9dd6bd4c258)
 
 Look over the report.  The red part of each bar marks code that was not touched when you ran `mvn test`.
 
@@ -431,7 +431,7 @@ You don't need to see the colors to find those gaps, because the report also giv
 * The `Missed` column to the left of the `Lines` column gives the number of lines that were not run by any test.
 
 Let's zoom in on this part:
-![image](https://github.com/user-attachments/assets/7970f262-6106-43a9-a677-607258b3e3a0)
+![Close-up of the row for the package edu.ucsb.cs156.spring.hello: the 'Missed Instructions' bar has a short red (not covered) section and 'Cov.' is 86%; the 'Missed Branches' bar is about half red and 'Cov.' is 50%](https://github.com/user-attachments/assets/7970f262-6106-43a9-a677-607258b3e3a0)
 
 It shows the package `edu.ucsb.cs156.spring.hello` and it shows that the code in this package has only 86% instruction coverage, and 50% branch coverage (the exact percentages may differ slightly from the screenshot depending on your Java and JaCoCo versions).  Our goal is to get that to 100%
 
@@ -442,13 +442,13 @@ It shows the package `edu.ucsb.cs156.spring.hello` and it shows that the code in
 
 So, how can we learn more?  Click on the package name  `edu.ucsb.cs156.spring.hello`; it's a link and it should open up a page that looks like this:
 
-![image](https://github.com/user-attachments/assets/ff40860d-39af-4de9-b1d0-d83c1e0fcb30)
+![JaCoCo page for the package edu.ucsb.cs156.spring.hello, with a row per class. Team has 75% instruction coverage and 50% branch coverage, and its bars are part red (not covered). Developer, HelloController and Application each have 100% instruction coverage, with all-green bars.](https://github.com/user-attachments/assets/ff40860d-39af-4de9-b1d0-d83c1e0fcb30)
 
 On *this* page, we see individual class names.  And we can see that all of the problems (lines not covered by tests) are in the `Team` class.
 
 So, now we can click on the link for `Team` and it takes us to a page like this one, where we see statistics for individual constructors and methods:
 
-![image](https://github.com/user-attachments/assets/d6677d54-14fc-4b10-9cd3-762ed873a28a)
+![JaCoCo page for the class Team, with a row per method. hashCode() and toString() have 0% instruction coverage and all-red (not covered) bars. equals(Object) has 79% instruction coverage and 50% branch coverage. The other seven rows, the two constructors and the getters, setters and addMember, are at 100%.](https://github.com/user-attachments/assets/d6677d54-14fc-4b10-9cd3-762ed873a28a)
 
 From here, we can see that three methods, in particular, are the ones not tested:
 * `hashCode`
@@ -457,7 +457,7 @@ From here, we can see that three methods, in particular, are the ones not tested
 
 Clicking on any of these three links takes us to a page with the source code, marked up with information about the line and branch coverages gaps.  Click on any one of these, and you'll be taken to a page that looks like this (I'm only showing the part from line 56 to the bottom, so you may need to scroll to see this view):
 
-![image](https://github.com/user-attachments/assets/9d126368-40b2-48bd-b210-1f3212aeebcf)
+![JaCoCo source view of Team.java, lines 59 to 95. Lines 60, 61 and 76 are highlighted green (covered). Lines 70, 73 and 77 in equals are yellow with a diamond marker (branches partly covered). Lines 71 and 74 in equals, line 85 in toString and line 93 in hashCode are red (not covered).](https://github.com/user-attachments/assets/9d126368-40b2-48bd-b210-1f3212aeebcf)
 
 A few things to notice:
 * Lines 60-61 are the `setMembers` method, which is fully covered by tests; jacoco shows this by highlighting those lines in green (this is also true of all the methods and constructors earlier in the file; scroll up to verify)
@@ -531,11 +531,11 @@ As with the line coverage reports from `jacoco`, the `pitest` report starts at t
 a surviving mutant is *bad*; it means that we were able to introduce what was likely a bug into the code, but no test caught the bug.)  We only killed 11 out of 25 mutants (you may see slightly different numbers on your machine), which is
 not very good.
 
-![image](https://github.com/user-attachments/assets/b13953d3-5ea7-42c4-8a5a-4369eba19a56)
+![Pit Test Coverage Report with 'Project Summary' and 'Breakdown by Package'. The one package, edu.ucsb.cs156.spring.hello, has 3 classes, with Line Coverage 90% (36/40), Mutation Coverage 44% (11/25) and Test Strength 58% (11/19). Each bar is green for that share and red for the rest.](https://github.com/user-attachments/assets/b13953d3-5ea7-42c4-8a5a-4369eba19a56)
 
 Next, click on the top level package to drill down into individual classes. That should look like this:
 
-![image](https://github.com/user-attachments/assets/ff3dc653-889f-4b0d-82e1-7ed3804724db)
+![Pit Test Coverage Report 'Package Summary' for edu.ucsb.cs156.spring.hello, with 'Breakdown by Class'. Developer.java: Line Coverage 100% (11/11), Mutation Coverage 22% (2/9), Test Strength 22% (2/9). HelloController.java: 100% on all three. Team.java: 83% (20/24), 46% (6/13), 86% (6/7).](https://github.com/user-attachments/assets/ff3dc653-889f-4b0d-82e1-7ed3804724db)
 
 We now see that while line coverage only showed that there was insufficient tests for `Team.java`, running
 pitest shows that we also have some problems in `Developer.java`.  So let's click into that file to see
@@ -543,18 +543,18 @@ what's going on:
 
 The top of the file looks fine:
 
-![image](https://github.com/user-attachments/assets/44490066-a3bb-4e1a-9940-4b52e974dac6)
+![Pitest source view of Developer.java, lines 1 to 25. Line 12 (the private constructor) is highlighted green as covered, and line 23 (the return in getName) is green with a mutation count of 1 beside its line number, meaning its mutant was killed. No line is red.](https://github.com/user-attachments/assets/44490066-a3bb-4e1a-9940-4b52e974dac6)
 
 But as we scroll down, we see the issues.   The lines with numbers to the right of the line numbers
 are lines that were mutated.  When the highlighting is green, the mutants were killed (or timed out), but when they are red,
 it means they survived. 
 
-![image](https://github.com/user-attachments/assets/8eb2b179-6132-4ea8-800a-ea4e266feea4)
+![Pitest view of Developer.java, lines 26 to 52, and its Mutations table. Line 33 (return in getGithubId) and lines 44 to 49 (the team.addMember calls) are red; the table marks them SURVIVED, for a replaced return value on line 33 and a removed addMember call on lines 44 to 49. Lines 23 and 50 are green, marked KILLED.](https://github.com/user-attachments/assets/8eb2b179-6132-4ea8-800a-ea4e266feea4)
 
 The numbers beside the line numbers can be treated like footnotes: they refer to the table below that shows
 what the mutation was, and what the outcome was.  You can also hover over any of these numbers and there's a pop up, like this one:
 
-![image](https://github.com/user-attachments/assets/504b35a1-2feb-40cd-8675-63dcd105ff7a)
+![Pop-up that appears when hovering over a mutation number in getTeam, reading '1. getTeam : removed call to edu/ucsb/cs156/spring/hello/Team::addMember → SURVIVED'](https://github.com/user-attachments/assets/504b35a1-2feb-40cd-8675-63dcd105ff7a)
 
 What this is telling us is that for each of the lines 44-49, if you remove the line of code completely, the *tests all still pass*.
 So, if these lines are important to the correct functioning of the code, we need a test for the *outcome* of calling these lines: one that passes when the line is present, and
@@ -762,7 +762,7 @@ and each could defend their choice.
 
 Either way, write these tests, and then check the pitest output again.  If you did it correctly, you should now have this on pitest for `Developer.java`:
 
-![image](https://github.com/user-attachments/assets/b0d40a7c-f3f7-48dc-b2f7-01c3e66cff40)
+![Pitest report row for Developer.java: Line Coverage 100% (12/12), Mutation Coverage 100% (10/10) and Test Strength 100% (10/10), with all three bars fully green](https://github.com/user-attachments/assets/b0d40a7c-f3f7-48dc-b2f7-01c3e66cff40)
 
 And, when you run `mvn spring-boot:run`, you should now see correct information for yourself, your github, and your team on the web pages.
 
@@ -791,7 +791,7 @@ We now want to get to full line and mutation coverage for Team.java
 
 We have this problem left to solve: three methods of Team.java have mutation coverage gaps:
 
-![image](https://github.com/user-attachments/assets/d32dc527-f7c1-4837-bc7f-6846361bda50)
+![Top of the JaCoCo page for the class Team: hashCode() and toString() each have 0% instruction coverage with all-red (not covered) bars, and equals(Object) has 79% instruction coverage and 50% branch coverage with bars part red and part green](https://github.com/user-attachments/assets/d32dc527-f7c1-4837-bc7f-6846361bda50)
 
 Before we can proceed, we need to understand what each of these methods is really doing.
 
@@ -929,7 +929,7 @@ So our test can just assert that the `toString` method returns what we expect fo
 Add this test, run `mvn test`, and if passes, run `mvn test pitest:mutationCoverage` again.  You should see that the `toString` method is now green 
 on the pitest report:
 
-![image](https://github.com/user-attachments/assets/c79f6adc-b2c9-453b-887b-58f7f565dde3)
+![Pitest source view of the toString method of Team, lines 80 to 87. Line 85, the return statement, is highlighted green with a mutation count of 1 beside its line number, meaning the mutant was killed.](https://github.com/user-attachments/assets/c79f6adc-b2c9-453b-887b-58f7f565dde3)
 
 Next, we tackle the equals method.
 
@@ -1088,7 +1088,7 @@ Now look at your repo on github.com.  You should see a green check instead of re
 
 Red check:
 
-<img width="1267" alt="image" src="https://github.com/user-attachments/assets/989499ef-f284-4ec9-b67a-1fbf52fc9eff">
+<img width="1267" alt="GitHub page for the repository jpa02-pconrad on the main branch, with a red X beside the latest commit message, just left of the commit hash" src="https://github.com/user-attachments/assets/989499ef-f284-4ec9-b67a-1fbf52fc9eff">
 
 Green Check: 
 

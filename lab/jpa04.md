@@ -113,15 +113,15 @@ Now you are ready to try running the integration and end-to-end tests that are a
 Still working in your {{page.repo_to_work_in}} repo, you are going to create an issue for your work on this team project.  *Each member of the team* should do this.
 
 1. Go to your team's repo, and go to the `Issues` tab.
-2. Click the <img width="95" alt="image" src="https://github.com/user-attachments/assets/585eeff7-e7f1-498a-ac6b-653874b5a6e1"> button at upper right.
+2. Click the <img width="95" alt="New issue" src="https://github.com/user-attachments/assets/585eeff7-e7f1-498a-ac6b-653874b5a6e1"> button at upper right.
 3. For the title, use <tt>Integration Tests for <i>DatabaseTable</i></tt>, replacing <tt><i>DatabaseTable</i></tt> with the name of the database table that you worked on in {{page.repo_to_work_in}}.
 4. For the description, enter <tt>Add at least one integration test for <i>DatabaseTable</i></tt>.
 5. Save the issue by clicking the <img width="152" alt="Submit New Issue" src="https://github.com/user-attachments/assets/9ba3bb0f-e4bd-49f4-97af-b3788bb606cf"> button.
 6. Now we want to add this to the Kanban board. There are multiple ways of adding this to your Kanban board, but the easiest can be done directly from this page. Find the part of the page that looks like this in the right hand side:
-   <img width="276" alt="image" src="https://github.com/user-attachments/assets/3a86e834-b830-4000-ad9a-b3a931b0ecc8">
+   <img width="276" alt="Projects section of the issue sidebar, showing 'None yet' and a gear icon at its upper right" src="https://github.com/user-attachments/assets/3a86e834-b830-4000-ad9a-b3a931b0ecc8">
    Click on the gear. It will bring up a box where you can type in the name of your project for {{page.repo_to_work_in}}, e.g. <tt>{{page.repo_to_work_in}}-{{page.sample_team}}</tt>.  Select this project. Then, the box should change to something like this:
 
-   <img width="318" alt="Issue on Project, with no status dropdown" src="https://github.com/user-attachments/assets/22145980-37be-4734-b66a-dc25d9e5849b">
+   <img width="318" alt="Projects section now listing the project 'team02-f24-04', with a 'Status: No status' dropdown below it" src="https://github.com/user-attachments/assets/22145980-37be-4734-b66a-dc25d9e5849b">
 
    Click the triangle beside `No Status` and change it to `To Do`.  This will put the issue in the todo column on your Kanban board.
 

@@ -79,11 +79,11 @@ Here is an example of the app you'll be implementing, up and running. Try loggin
 
 You should see the following home page when you load this app:
 
-<img width="593" height="213" alt="image" src="https://github.com/user-attachments/assets/d4785532-94ef-4e3b-a418-4d8d7e5c132d" />
+<img width="593" height="213" alt="Home page reading 'This is the homepage for jpa03 which is simply a backend with no frontend.' with a list: 'Not logged in', a 'Login' link, 'Roles:' showing ROLE_ANONYMOUS, and links 'Swagger API Links' and 'H2 console (only on localhost)'" src="https://github.com/user-attachments/assets/d4785532-94ef-4e3b-a418-4d8d7e5c132d" />
 
 Try clicking the `login` button.  You should be presented with the opportunity to login using your UCSB Google credentials.  After that, you should see something like this:
 
-<img width="734" height="251" alt="image" src="https://github.com/user-attachments/assets/f1b89dad-97b3-46eb-a9e3-77623d16843f" />
+<img width="734" height="251" alt="Same home page after logging in: 'Currently logged in as' followed by a UCSB email address, a 'Logout' link, 'Roles:' listing OAUTH2_USER, ROLE_ADMIN, ROLE_MEMBER, ROLE_USER and three SCOPE entries, and links 'Swagger API Links' and 'H2 console (only on localhost)'" src="https://github.com/user-attachments/assets/f1b89dad-97b3-46eb-a9e3-77623d16843f" />
 
 The three remaining links allow you to:
 * logout
@@ -100,8 +100,8 @@ The two database tables that can be maintained by the backend of this app are:
 
 <table>
 <thead><tr><th>UCSB Dates</th><th>ToDos</th></tr></thead>
-<tbody><tr><td><img width="442" height="323" alt="image" src="https://github.com/user-attachments/assets/a3fb4bbd-bbd8-45ee-a5eb-233102f45593" />
-</td><td><img width="771" height="536" alt="image" src="https://github.com/user-attachments/assets/ee3769ea-2113-4de3-b381-f511ba62ca98" />
+<tbody><tr><td><img width="442" height="323" alt="Swagger listing headed 'UCSBDates' with five endpoints: GET /api/ucsbdates 'Get a single date', PUT /api/ucsbdates 'Update a single date', DELETE /api/ucsbdates 'Delete a UCSBDate', POST /api/ucsbdates/post 'Create a new date', GET /api/ucsbdates/all 'List all ucsb dates'" src="https://github.com/user-attachments/assets/a3fb4bbd-bbd8-45ee-a5eb-233102f45593" />
+</td><td><img width="771" height="536" alt="Swagger listing headed 'Todos' with nine endpoints: GET, PUT and DELETE /api/todos for the current user's todo; GET, PUT and DELETE /api/todos/admin for any user's todo (admin only); POST /api/todos/post to create one; GET /api/todos/all for this user's todos; GET /api/todos/admin/all for all todos" src="https://github.com/user-attachments/assets/ee3769ea-2113-4de3-b381-f511ba62ca98" />
 </td></tr></tbody>
 </table>
 
@@ -172,7 +172,7 @@ Go to the webpage for your repo on Github, e.g. <tt>https://github.com/{{page.co
 
 The menu will look like this: the `Actions` tab is fourth from the left:
 
-<img width="1048" alt="image" src="https://github.com/user-attachments/assets/330f4487-cb2b-41eb-99c3-a27a47cca3d0" />
+<img width="1048" alt="GitHub repository ucsb-cs156-s25/jpa03-pconrad with its row of tabs: Code, Issues, Pull requests, Actions, Projects, Wiki, Security, Insights, Settings" src="https://github.com/user-attachments/assets/330f4487-cb2b-41eb-99c3-a27a47cca3d0" />
 
 When you click on the `Actions` tab, it should look like one of the images below, depending on whether Actions are already enabled or not.
 * Note that you can click on the images below to zoom in on them.
@@ -191,10 +191,10 @@ If GitHub Actions are already enabled:
 <tbody>
 <tr>
 <td>
-<img width="476" alt="image" src="https://github.com/user-attachments/assets/a7e42344-8591-47de-88db-fd41c2ab36a0" />  
+<img width="476" alt="Actions tab with the heading 'Workflows aren't being run on this repository', the message 'GitHub Actions is not currently enabled on this repository.' and a green 'Enable Actions on this repository' button" src="https://github.com/user-attachments/assets/a7e42344-8591-47de-88db-fd41c2ab36a0" />  
 </td>
 <td>
-<img width="984" alt="image" src="https://github.com/user-attachments/assets/01dc2c3f-ac2f-43f5-b57b-70acf3308f16" />  
+<img width="984" alt="Actions tab with an 'All workflows' sidebar listing workflows such as '02-gh-pages-rebuild-part-1' and '10-backend-unit: Java Unit tests', and a list headed '2 workflow runs' whose first run has a green check mark" src="https://github.com/user-attachments/assets/01dc2c3f-ac2f-43f5-b57b-70acf3308f16" />  
 </td>
 </tr>
 </tbody>
@@ -210,13 +210,13 @@ Next, visit the file [`docs/github-pages.md`]({{page.starter_repo}}/blob/main/do
 
 When you've completed this step, on your main repo page on Github, the link at right under `About` (near the Gear icon) should take you to the Github Pages for your repo; it should look like this:
 
-<img width="375" alt="image" src="https://github.com/user-attachments/assets/4113c0b3-147e-46af-a784-8b60633c565a" />
+<img width="375" alt="'About' section of a GitHub repo page with a gear icon and, below it, a link that starts 'ucsb-cs156-s25.github.io/jpa03-pcon' and is cut off" src="https://github.com/user-attachments/assets/4113c0b3-147e-46af-a784-8b60633c565a" />
 
 The link will be of the form: <tt>https://{{page.course_org_name}}.github.io/jpa03-<i>yourGithubId</i></tt>, where <tt><i>yourGithubId</i></tt> is replaced by your Github Id.   Click on the link, and:
 * you should see a page like this one (this image only shows the top portion of the page, not the entire page.)
 * the links to `javadoc`, `jacoco`, and `pitest` should all work (i.e. they are not dead links).
 
-<img width="620" alt="image" src="https://github.com/user-attachments/assets/9865af73-9ce9-4508-b25d-dd98a09287bf" />
+<img width="620" alt="Web page at ucsb-cs156-s25.github.io/jpa03-pconrad titled 'Documentation for jpa03-pconrad', with 'Source Repo' and 'Github Actions' links, a 'Documentation' table with a 'javadoc' link, and a 'Test Coverage' table with 'jacoco' and 'pitest' links" src="https://github.com/user-attachments/assets/9865af73-9ce9-4508-b25d-dd98a09287bf" />
 
 If this is *not* what you see: 
 
@@ -358,7 +358,7 @@ Then you ae ready to try to get your app up and running on Dokku.
 
 Here's what the upper right hand corner of your main repo page should look like after configuring Github Pages:
 
-<img width="326" height="99" alt="image" src="https://github.com/user-attachments/assets/216af037-912f-473d-8c51-4dc16d4488ba" />
+<img width="326" height="99" alt="'About' section of a GitHub repo page with a gear icon and, below it, a link that starts 'ucsb-cs156-f25.github.io/jpa03-pcon' and is cut off" src="https://github.com/user-attachments/assets/216af037-912f-473d-8c51-4dc16d4488ba" />
 
 The steps to get your app up and running on Dokku are documented here:
 
@@ -416,7 +416,7 @@ If it doesn't work:
 
 At the top of your README.md, you'll find this (the link to the example app in your `README.md` may differ a little from the one in this picture):
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/1119017/235758700-20b3d8cf-d0dc-4182-8e6d-5e6ef551956a.png">
+<img width="500" alt="README headed 'STARTER-jpa03'. A box reads 'TODO: Change link below from the example running app to your own running app', gives the example 'Running at:' https://jpa03-cgaucho.dokku-13.cs.ucsb.edu, and ends 'Then remove this TODO item.' Below it: 'Running at: https://starter-jpa03.dokku-00.cs.ucsb.edu'" src="https://user-images.githubusercontent.com/1119017/235758700-20b3d8cf-d0dc-4182-8e6d-5e6ef551956a.png">
 
 Follow these instructions; i.e.
 
@@ -437,7 +437,7 @@ Follow these instructions; i.e.
 Afterwards it should look something like this (but with your actual Dokku link,
 not the example value shown here).
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/1119017/235759017-e48fdcf6-abb7-40e7-8ae8-71173113d4cd.png">
+<img width="500" alt="README headed 'STARTER-jpa03' followed directly by the line 'Running at: https://jpa03-cgaucho.dokku-13.cs.ucsb.edu', with no TODO box" src="https://user-images.githubusercontent.com/1119017/235759017-e48fdcf6-abb7-40e7-8ae8-71173113d4cd.png">
 
 To check your work, go to the main page for your repo on GitHub (<tt>https://github.com/{{page.course_org_name}}/{{page.title}}-<i>yourGithubId</i></tt>), and click on the link in the `README.md` that is shown there.  It should take you to *your own* running app.  If it does, you are ready for Step 6.
 
@@ -506,12 +506,12 @@ List of tasks the instructor should do prior to releasing this lab.
 
   This is needed so that the github actions scripts have write access to the directory.
 
-  <img width="943" alt="image" src="https://github.com/ucsb-cs156/f23/assets/1119017/de8c9efe-7bcd-48a1-97d5-0c0aa68a68db">
+  <img width="943" alt="'Workflow permissions' settings with 'Read and write permissions' selected, 'Read repository contents and packages permissions' not selected, 'Allow GitHub Actions to create and approve pull requests' unchecked, and a 'Save' button" src="https://github.com/ucsb-cs156/f23/assets/1119017/de8c9efe-7bcd-48a1-97d5-0c0aa68a68db">
 
 
   This setting is probabaly also a good idea:
 
-  <img width="972" alt="image" src="https://github.com/ucsb-cs156/f23/assets/1119017/99fead23-d9d0-4373-a435-466c5ef9e752">
+  <img width="972" alt="'Fork pull request workflows from outside collaborators' settings with the third of three options, 'Require approval for all outside collaborators', selected, and a 'Save' button" src="https://github.com/ucsb-cs156/f23/assets/1119017/99fead23-d9d0-4373-a435-466c5ef9e752">
 
 
 </details>
