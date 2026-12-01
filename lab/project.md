@@ -590,6 +590,7 @@ set_source_repo courses f26 01 02 03 04
 
 Then sync from main 
 
+```
 sync_from_main() {
  local proj="$1"; local qxx="$2"; shift; shift; local teams=("$@")
  for t in "${teams[@]}"; do
