@@ -568,7 +568,7 @@ update_team_pr() {
     git push origin "${team}"
   done
 }
-update_team_pr courses 01 02 03 04
+update_team_pr courses f26 01 02 03 04
 ```
 
 </details>
