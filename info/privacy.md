@@ -5,9 +5,7 @@ layout: default
 parent: info
 ---
 
-# {{page.title}}
-
-**{{page.description}}**
+# {{page.title}} - {{page.description}}
 
 This privacy policy applies to the web applications developed and deployed by students and staff of {{site.course}} ({{site.quarter}}) at UC Santa Barbara as part of their coursework (for example, apps deployed at addresses ending in `.cs.ucsb.edu`, or run on `localhost` during development).
 

@@ -12,7 +12,7 @@
 
 
 
-## Clarifications about the PR end game
+### Clarifications about the PR end game
 
 * 11:59 Thursday of week 8 was the last day that you can submit *new* PRs to be reviewed by staff.
 * By today, PRs need to be *already in a mergeable state*

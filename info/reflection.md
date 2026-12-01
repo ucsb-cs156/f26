@@ -5,6 +5,8 @@ layout: default
 parent: info
 ---
 
+# {{page.title}} - {{page.description}}
+
 If the embedded frame below is difficult to read, you can read this document 
 [Directly on Google Docs](https://docs.google.com/document/d/1wLRWv3-nKdhsValX8Vsx1CoFrbCKgYHTY-nib722Df0/edit?usp=sharing)
 

@@ -7,7 +7,7 @@ layout: default
 parent: lectures
 ---
 
-# {{page.title}} - {{page.descripion}}
+# {{page.title}} - {{page.description}}
 
 ## What's left:
 
@@ -23,7 +23,7 @@ parent: lectures
   * Please complete it sometime during finals week.
 
 
-# team04 and final summary PR
+## team04 and final summary PR
 
 {% include final_summary_pr.md %}
 
@@ -39,7 +39,7 @@ parent: lectures
 
 {% include example_videos.md %}
 
-# Next week
+## Next week
 
 ## Final Class Meeting
 

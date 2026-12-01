@@ -3,7 +3,7 @@
 Notes about the final retro
 </summary>
 
-# Final Retro
+### Final Retro
 
 The instructions for the final retro are in the usual place on the Google Drive (gdrive link on your slack channel).
 
@@ -19,7 +19,7 @@ Other than that, it's like any other retro.
 Submit on Canvas here:
 * <https://ucsb.instructure.com/courses/20058/assignments/245872>
 
-# Notes about the final retro
+### Notes about the final retro
 
 You have a choice when to schedule the Final Retro.
 

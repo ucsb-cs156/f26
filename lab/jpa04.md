@@ -62,7 +62,7 @@ In this exercise, you'll do five things, working in the team repo from {{page.re
 6. Make a pull request containing these two tests.
 7. Submit a link to the pull request on Canvas.
 
-# Part 1.1: Getting Started
+## Part 1.1: Getting Started
 
 (For a video covering this section, see: {{page.video_integration_tests}})
 
@@ -108,7 +108,7 @@ Links to the repos
 
 Now you are ready to try running the integration and end-to-end tests that are already in the starter code (instructions in next step.)
 
-# Part 1.2: Create two new issues
+## Part 1.2: Create two new issues
 
 Still working in your {{page.repo_to_work_in}} repo, you are going to create an issue for your work on this team project.  *Each member of the team* should do this.
 
@@ -128,7 +128,7 @@ Still working in your {{page.repo_to_work_in}} repo, you are going to create an 
 7. Do the same thing for a second issue, with title <tt>End 2 End Tests for <i>DatabaseTable</i></tt>, and description <tt>Add at least one end to end test for <i>DatabaseTable</i></tt>.
 
    
-# Part 1.3: Understanding integration and end-to-end tests
+## Part 1.3: Understanding integration and end-to-end tests
 
 Before you begin working on the integration and end-to-end tests for the code you wrote in team02 and {{page.repo_to_work_in}}, you'll need to know how to run the tests that already exist in the codebase.
 
@@ -147,7 +147,7 @@ The starter code contains a number of Java test files, under the `integration` a
 
 These test files just contain a selection of examples of what kind of tests you could write for the backend and frontend that you worked on in team02 and {{page.repo_to_work_in}}. This assignment is relatively open-ended and any test that satisfies the submission criteria will be sufficient.
 
-# Part 1.4: Running the tests
+## Part 1.4: Running the tests
 
 You may be used to running `mvn test` in order to run the test suite for the application, but integration and end-to-end tests run with a seperate command.
 
@@ -190,7 +190,7 @@ Our tests run "headless" by default and you can configure the tests to run "not 
 INTEGRATION=true HEADLESS=false mvn failsafe:integration-test
 ```
 
-# Part 2: Your task
+## Part 2: Your task
 
 After understanding how to run the tests, you can begin working on the tests using the examples for the parts of the application that you work on in team01 and team02.
 
@@ -260,7 +260,7 @@ When you've written at least one end to end test and it passes:
 3. Ask a team member for a code review
 
 
-# Part 3: Submitting
+## Part 3: Submitting
 
 As a team, every time class meets, do a standup and a review of the Kanban board.
 
@@ -270,7 +270,7 @@ As the deadline approaches, you may also need to:
 
 When all team members are finished, and all PRs are merged, submit two links to your pull requests which have been merged to the Canvas assignment here: <{{page.canvas}}> 
 
-## Videos
+### Videos
 
 NOTE: These videos refer to "team03", but that's just the old name of this assignment.  This quarter we are calling it "jpa04" and grading it individually, but the video
 content is still valid.
