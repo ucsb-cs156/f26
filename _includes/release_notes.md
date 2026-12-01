@@ -4,8 +4,6 @@
 Release notes
 </summary>
 
-# Release Notes
-
 You are required to prepare a set of release notes as a team.
 
 Please prepare these as a Google Drive document in the same folder where you do your retros.
@@ -16,7 +14,7 @@ Please include the name of your team and a link to your repo at the top of the p
 along with the names of the members of your team.
 
 
-## What goes in the release notes
+### What goes in the release notes
 
 The release notes should summarize:
 * For the actual *users* of the application, a summary of what changes they notice from the way the app was at the start of the course to now.
@@ -24,7 +22,7 @@ The release notes should summarize:
 * It does not have to be every single last detail of every change; it should focus on the big picture of things users/developers would need or want to know. 
 * Before and after screenshots can be helpful.
 
-## Samples
+### Samples
 
 You can find samples of release notes at these links:
 
@@ -36,7 +34,7 @@ You can find samples of release notes at these links:
 
 We do not have any samples for Frontiers since this is the first quarter that CS156 teams have worked on proj-frontiers.
 
-## How to submit
+### How to submit
 
 Work colletively on this as a team.   When finished, submit a link to either your Google Drive doc on Canvas under the assignment `ReleaseNotes`
 

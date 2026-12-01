@@ -7,7 +7,7 @@ layout: default
 parent: lectures
 ---
 
-# {{page.title}} - {{page.descripion}}
+# {{page.title}} - {{page.description}}
 
 ## Work on PRs!
 
@@ -47,23 +47,23 @@ You can read more about those below.
 
 
 
-# Final Class Meeting
+## Final Class Meeting
 
 {% include final_class_meeting.md %}
 
-# Release Notes
+## Release Notes
 
 {% include release_notes.md %}
 
-# Final Presentation
+## Final Presentation
 
 {% include final_presentation.md %}
 
-# Example Videos
+## Example Videos
 
 {% include example_videos.md %}
 
-# Final Exam
+## Final Exam
 
 {% include final_exam.md %}
 

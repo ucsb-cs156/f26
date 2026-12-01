@@ -28,6 +28,8 @@ num_database_tables_alpha: 6
 project_title: team01
 ---
 
+# {{page.title}} - {{page.description}}
+
 <style>
   tt {white-space: pre; font-size: 80%;}
   code {white-space: pre}
@@ -110,7 +112,7 @@ Here's how that will play out in detail:
 
 As long as you are not done with your contribution to the project, you should always have at least one issue in the `In Progress` column (the thing you are working on to contribute to the team's work.)
 
-# The Kanban board belongs to the team
+## The Kanban board belongs to the team
 
 The staff has pre-populated your Kanban board with a number of issues to help you get started.  However, please be aware of these important points:
 
@@ -122,7 +124,7 @@ The purpose of the Kanban board is primarily to *serve the team* as a visual rep
 It is true that since this is a *course*, there is an aspect that you are maintaining the Kanban board for a "grade", as part of an "assignment"&mdash;but the hope is that ultimately, you'll see the intrinsic value of keeping a board like this up-to-date so that the team has way to see what's going on with the project at a glance.
 
 
-## Repos for team01
+### Repos for team01
 
 Here are the links to the repos and Kanban (project) boards for team01
 
@@ -137,7 +139,7 @@ If your Kanban is not yet populated, i.e. you don't see {{page.num_issues}} in t
 populate the Todo column with all of the issues in your repo.
 </summary>  
 
-### To populate the `Todo` column with all issue in the repo
+#### To populate the `Todo` column with all issue in the repo
 
 BEFORE YOU START: Make sure that no-one else on the team, and no-one on the staff is already doing this!  If more than one team member does this, it makes a big mess.  Use *both* your team slack channel (as well as talking to people live, in person) to coordinate this.
 
@@ -158,7 +160,7 @@ This animation illustrates the process:
 
 </details>
 
-## Work on your own laptop, not CSIL
+### Work on your own laptop, not CSIL
 
 You should be working with a Java/Javascript setup on your
 own laptop by this point, not on CSIL.
@@ -168,7 +170,7 @@ For advice on what to install, see:
 
 If this presents a difficulty, please contact the instructor ASAP so that some arrangement can be made for your situation.
 
-## Big Picture: what is team01 all about?
+### Big Picture: what is team01 all about?
 
 We'll be working to create six database tables:
 
@@ -189,7 +191,7 @@ Then, we'll add API endpoints that allow you to create, read, update and destroy
 More detail about what that looks like on Swagger
 </summary>
 
-### CRUD operations on Swagger
+#### CRUD operations on Swagger
 
 Here's what the CRUD operations look like for the two example database tables in the starter code:
 
@@ -206,14 +208,14 @@ how the database is supposed to work.
 
 </details>
 
-## The Kanban board contents
+### The Kanban board contents
 
 You should see {{page.num_issues}} issues on the board in the ToDo column when you start.  From a high-level standpoint, you'll be resolving all of the issues on the Kanban board, which are divided into two types:
 
 * There are {{page.num_top_level_issues}} issues that pertain to the whole project; these are for the entire team to divide up (so about one per person, though the team can divide those up any way they see fit.)
 * There are also {{page.num_issues_per_table_alpha}} issues for each of the {{page.num_database_tables_alpha}} database tables: for example, there are {{page.num_issues_per_table_alpha}}  issues that pertain to the `UCSBDiningCommonsMenuItems` table.   Typically, each team member will choose one database table (e.g. `Articles` and then complete  all {{page.num_issues_per_table_alpha}} of the issues pertaining to `Articles`.
 
-### Set up Tasks
+#### Set up Tasks
 
 These appear only once on the board for the entire team; there are a total of {{page.num_top_level_issues}} them.
 
@@ -226,7 +228,7 @@ These appear only once on the board for the entire team; there are a total of {{
 | Adjusting the links in the README.md for the dokku deployments |
 | Submitting the final project on Gradescope (this is the *last* thing the team will do) |
 
-### Coding Tasks
+#### Coding Tasks
 
 These are done by each team member for their database table, so each of these {{page.num_issues_per_table}} issues appears
 once for each of the {{page.num_database_tables}} database tables.
@@ -243,7 +245,7 @@ once for each of the {{page.num_database_tables}} database tables.
 There is more detail both in the instructions below and on the issues themselves about how to proceed.
 
 
-## It's still a *team* project.
+### It's still a *team* project.
 
 Having said that, it is still the responsibility of the *entire team* to get all the issues for all  {{page.num_database_tables_alpha}}  of the tables completed. So, even if/when you are "finished with the {{page.num_issues_per_table_alpha}} issues for your table", please *still stay in class* and help others on your team, do code reviews, and generally see where you can be helpful.
 
@@ -254,7 +256,7 @@ The time/effort you invest now in helping to build the capacity of your team wil
 * If you want to have a private 1-1 chat, that's good too, but please start with a Slack message so that we can keep track of who is telling us what; with sixteen teams (and sometimes 32 or more teams over the course of an academic year) it gets difficult to remember who we talked to about what.
 
 
-## What you'll do: Process
+### What you'll do: Process
 
 From a process standpoint, here's how this project works:
 
@@ -294,7 +296,7 @@ From a process standpoint, here's how this project works:
    When all issues are finished, complete the "Submit on Gradescope" issue. It may contain a checklist of things to review as you submit.
 
 
-# Getting started
+## Getting started
 
 To get started:
 
@@ -313,7 +315,7 @@ To get started:
   git checkout -b Chris-ReqRequestTable
   ```
 
-## Check your Java and Maven versions before running `mvn`
+### Check your Java and Maven versions before running `mvn`
 
 Before running any `mvn` command in your team01 repo (for example `mvn spring-boot:run` or `mvn test`), make sure that the shell you are using has
 Java {{site.java_version}} (the SDKMAN distribution <tt>{{site.jdk_distribution}}</tt>) and Maven {{site.maven_version}} selected, as described in the
@@ -334,7 +336,7 @@ The starter code includes an `.sdkmanrc` file (so `sdk env` selects the right Ja
 
 Also: set up your dev deployment on dokku (see the issue: "(your-database-table) - Create personal dokku dev deployment"
 
-# More details on team01
+## More details on team01
 
 The rest of the material below is extra background/explanation to help you understand the assignment.
 
@@ -356,7 +358,7 @@ In addition, we'll practice further with a few concepts that we touched on in `j
 - Working with feature branches, issues, a Kanban board, pull requests, and GitHub actions scripts
 - Working with code coverage and mutation testing
 
-## The two database tables in the starting code
+### The two database tables in the starting code
 
 Your starter code at <{{page.starter_repo}}> provides Spring Boot code with the ability to do CRUD operations on two database tables:
 
@@ -410,7 +412,7 @@ The `UCSBDiningCommons` table has six columns, is indexed by a string `@Id` fiel
 ]
 ```
 
-## Your task: add CRUD for additional database tables
+### Your task: add CRUD for additional database tables
 
 You'll be adding CRUD operations for six additional database tables; one per team member:
 
@@ -431,7 +433,7 @@ As you look over these, note that some of them use an *autogenerated `Long`* as 
 already in the data.  That may not make any sense to you right now, but there is an explanation immediately following the list of database tables.
 We'll also go over this in lecture.
 
-### (1) UCSB Dining Commons Menu Item
+#### (1) UCSB Dining Commons Menu Item
 
 <details markdown="1">
 
@@ -456,7 +458,7 @@ Here are some sample values:
 
 </details>
 
-### (2) UCSB Organization
+#### (2) UCSB Organization
 
 <details markdown="1">
 <summary>
@@ -483,7 +485,7 @@ Here are some sample values:
 </details>
 
 
-### (3) Recommendation Request
+#### (3) Recommendation Request
 
 <details markdown="1">
 <summary>
@@ -513,7 +515,7 @@ Here are some sample values:
 </details>
 
 
-### (4) Menu Item Review
+#### (4) Menu Item Review
 
 <details markdown="1">
 <summary>
@@ -577,7 +579,7 @@ Here are some sample values:
 </details>
 
 
-### (5) Help Request
+#### (5) Help Request
 
 <details markdown="1">
 
@@ -607,7 +609,7 @@ Here are some sample values:
 </details>
 
 
-### (6)  Articles
+#### (6)  Articles
 
 <details markdown="1">
 
@@ -635,7 +637,7 @@ Here are some sample values:
 </details>
 
 
-## Adding a database table
+### Adding a database table
 
 To add an SQL database table in Spring Boot, you typically add two files:
 
@@ -646,7 +648,7 @@ In addition, you'll need to add a `database migration` file in order to create t
 
 There is more information in the sections below as well as on the Kanban Board issues themselves to guide you through the process.
 
-### What is an `@Entity` class?
+#### What is an `@Entity` class?
 
 Every database table starts with an `@Entity class that defines what one row of the table contains.
 
@@ -657,7 +659,7 @@ For the most part think of it as a "plain old java object" that just has the bas
 We typically use singular nouns for the entity class, e.g. `UCSBDate`, `UCSBDiningCommons`
 
 
-### Two types of id values for an `@Entity` class
+#### Two types of id values for an `@Entity` class
 
 In Spring, each `@Entity` class has a *primary key* marked with the annotation `@Id`.
 
@@ -688,7 +690,7 @@ There are two strategies for dealing with this requirement:
    private String code;
    ```
 
-### The `@Entity` class in more detail
+#### The `@Entity` class in more detail
 
 <details markdown="1">
 <summary markdown="1">
@@ -749,7 +751,7 @@ With these annotations in place, it's a simple matter of defining private fields
 </details>
 
 
-### What is a `@Repository` class?
+#### What is a `@Repository` class?
 
 A second part of setting up a database table in Spring is creating a `@Repository` class.
 
@@ -783,7 +785,7 @@ As you look over your database table description above, take note of which of th
 * Choose `UCSBDate` as your example to follow when the id field is going to be an integer, e.g. in the cases of `UCSBDiningCommonsMenuItems`,  `RecommendationRequests`, `MenuItemReviews`, `HelpRequests`, `Articles`
 * Choose `UCSBDiningCommons` when the id field is going to be a unique string that's part of the data, e.g. in the cases of `UCSBOrganizations`.
 
-### The `@Repository` class in more detail
+#### The `@Repository` class in more detail
 
 <details markdown="1">
 <summary markdown="1">
@@ -812,7 +814,7 @@ In any case, if/when you do need to understand that, here is some documentation 
 
 </details>
 
-### What is a `Database Migration` file?
+#### What is a `Database Migration` file?
 
 The third part of setting up your new table is a creating a *database migration file*.
 
@@ -822,7 +824,7 @@ In Liquibase, a migration file describes how a change should be applied to a giv
 * Each change set has an `id` such as `Articles-1`.  The `id` is typically the name of the `@Entity` class followed by a number; these numbers just start at 1 and increase with each change set. , -the number of the `changeSet` in the file, Example: Articles-1.
 * In addition to that each `changeSet` has an `author`, some `preconditions` and most important, a list of `changes`.
 
-### The `Database Migration` file in more detail
+#### The `Database Migration` file in more detail
 
 <details markdown="1">
 <summary markdown="1">
@@ -915,7 +917,7 @@ For more information on Liquibase you can visit <https://ucsb-cs156.github.io/to
 
 Note that these files only describe the creation of a table, however on the real world you will most likely be describing changes like adding a new column or deleting an existing table etc. for all possible changes you can make to the database using the changes sets you can see <https://docs.liquibase.com/change-types/home.html>
 
-### About that `UCSBDATES_PK`
+#### About that `UCSBDATES_PK`
 
 Here's what that means, and what you should do in your code: 
 * *Constraints* are rules that a database table is required to follow
@@ -928,7 +930,7 @@ Here's what that means, and what you should do in your code:
 
 That is a more sustainable naming convention.
 
-### CamelCase vs. Snake Case
+#### CamelCase vs. Snake Case
 
 One unexpected thing that you will likely encounter: when a database field is named with  a `camelCaseTypeVariable` such as `diningCommonsCode`, when you put this variable
 into the database migration file, you need to convert it to `SNAKE_CASE` like this: `DINING_COMMONS_CODE`. 
@@ -951,7 +953,7 @@ It is possible to override this behavior, but this is the default.
 </details>
 
 
-## More Hints
+### More Hints
 
 Here are some common problems that folks may run into.
 
@@ -996,7 +998,7 @@ problems students run into.
 
 In the meantime, use the {% include slack.html channel="help-team01" %} channel to ask questions.
 
-## A note about open source
+### A note about open source
 
 Note that this assignment is open source.
 
@@ -1016,7 +1018,7 @@ I'm trusting you to do the right thing.   This is practice for when, later on, y
 all working on different assignments.
 
 
-# Details: Controller methods and tests
+## Details: Controller methods and tests
 
 The examples for the Controllers and Controller Tests are in these files:
 
@@ -1031,11 +1033,11 @@ You should be able to find the code you need for each of the methods, and use it
 
 If you need additional guidance, ask on the {% include slack.html channel="help-team01" %} channel, and we'll try to steer you in the right direction.
 
-# When you are done
+## When you are done
 
 When all branches are merged to main, all tasks on Kanban board in the done column, please submit on Gradescope.
 
-## Video Resources
+### Video Resources
 
 | Topic | Video | Length |
 |-------|-------|--------|
@@ -1049,7 +1051,7 @@ When all branches are merged to main, all tasks on Kanban board in the done colu
 Total running time: 3 hours, 38 minutes.
 
 
-# Instructor Resources
+## Instructor Resources
 
 
 <details markdown="1">

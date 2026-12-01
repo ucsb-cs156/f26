@@ -27,7 +27,7 @@ On {{ page.assigned | date: '%A %B %d %Y at %l:%M%p' }}, in discussion, we'll la
 
 This page describes how that will roll out.
 
-# Due Date
+## Due Date
 
 The due date for getting PRs in, green on CI, and reviewed by a member of your student team is {{ page.due | date: '%A %B %d %Y at %l:%M%p'  }}.
 
@@ -38,14 +38,14 @@ After that, you may only:
 Taking on new work after that point is not permitted, since we need time for the staff to review the work already completed, and get it merged so that you can make your final release notes and final video presentation.
 
 
-# Links
+## Links
 
 | Team <br ><span style="font-size:80%">Links to Slack</span>| Project <br ><span style="font-size:80%">Links to Legacy Repo</span> | Team Repo | PRs | Github Pages | Kanban | Dokku Prod | Dokku qa |
 |------|----|------|-----|--------------|--------|------------|----------|{% for team in site.teams %}{% capture repoName %}proj-{{team.legacy_project}}-{{team.team}}{% endcapture %}
 |  {% capture team_channel %}team-{{ team.team }}{% endcapture %}{% include slack.html channel=team_channel text=team.team %} | [{{team.legacy_project}}](https://github.com/ucsb-cs156/proj-{{team.legacy_project}}) | [ team repo ]({{page.githubOrgUrl}}/{{repoName}}) |   [ PRs ]({{page.githubOrgUrl}}/{{repoName}}/pulls) |  [ github pages ]({{page.githubPagesUrl}}/{{repoName}}) | [ kanban ]({{page.githubProjectsUrl}}/{{team.legacy_kanban}}) | [ dokku prod ](https://{{team.legacy_project}}.dokku-{{team.dokku}}.cs.ucsb.edu) | [ dokku qa ](https://{{team.legacy_project}}-qa.dokku-{{team.dokku}}.cs.ucsb.edu) |{% endfor %}
 
 
-# The Assignment, Briefly.
+## The Assignment, Briefly.
 
 In this project:
 
@@ -80,7 +80,7 @@ In this project:
   has rated you significantly below the team average
 * Points beyond 100 can count as extra credit as explained below.
 
-# Points beyond 100
+## Points beyond 100
 
 If you accumulate more than 100 project points, the additional points may count as extra credit, at a rate of 1 extra credit point for each 10 points over 100 earned, up to a maximum project grade of 110.  For example:
 
@@ -98,7 +98,7 @@ If you accumulate more than 100 project points, the additional points may count 
 
 Your final project grade is maxed out at 110 total project points--any points in excess of 110 will not count towards your grade (though you'll probably learn a lot from having under taken the work to earn them.)
 
-# Individual Grade
+## Individual Grade
 
 In addition, you'll get an individual grade for your participation on the project, 
 based on your contribution to the overall effort.  As long as you made reasonable contributions the team's work, this grade will typically be similar to the overall
@@ -114,7 +114,7 @@ However, it may be higher or lower if your individual performance is signficantl
 * etc.
 
 
-# Sprint Planning for Legacy Code project
+## Sprint Planning for Legacy Code project
 
 Each team already has a Kanban board setup for the legacy code project (see links above).   However unlike in your team01, team02, and team03 projects, it's up to you to populate this yourself.
 
@@ -125,7 +125,7 @@ You may not get through all of the Sprint planning today, but {{ page.assigned |
 * The previous bullet point should *remain true* until your team reaches 100 points
 * This may require breaking issues out of an epic.  In some cases, you may need to assign different team members to work on backend and frontend issues from the same epic in parallel, or pair-program on some of the early issues.
 
-## How you earn points for your Team
+### How you earn points for your Team
 
 Teams accumulate points when PRs are merged into main
 * That is only done by the course staff for these projects.
@@ -147,7 +147,7 @@ Points belong to the whole team, not to individuals
 * Having said that, really low CATME scores might result in a grade reduction.
 
 
-## Where do issues come from?
+### Where do issues come from?
 
 For issues, you'll need to do a bit more work that in the previous team projects.
 
@@ -163,7 +163,7 @@ Each of your repos is populated with an issues list (see the issues tab).
 
 Staff may add to these issues over the course of the project; when we do, we'll post an announcement in the project slack channels.
 
-## You are encouraged to keep each PR small.
+### You are encouraged to keep each PR small.
 
 For example, implementing a new feature may require
 * A new React Component (with tests and storybook entries, and perhaps fixtures to support those)
@@ -178,7 +178,7 @@ Each of these could (and arguably should be) a separate PR!  This helps to keep 
 Still, you may need to document in the issues what the dependencies are (e.g. "do issue 12 and 13 before starting 14").
 
 
-# Dokku prod and qa instances
+## Dokku prod and qa instances
 
 There are already prod and qa instances set up for each application 
 on your respective dokku machines.
@@ -197,7 +197,7 @@ but be sure to coordinate with your team.
 
 Also: you really should have your own dev instances for doing most testing and demonstration of PRs.
 
-## Personal dev deployments.
+### Personal dev deployments.
 
 Each team member should also create their own dev instance or instances as needed.
 
@@ -206,7 +206,7 @@ You have one from your work on {{page.jpa_create_dev}} if you completed it alrea
 It's entirely reasonable that you might end up with 12-18 dev dokku deployments of your app before it's all said and done, though it's best to not get too carried away with creating these; please *reuse* them after PRs get merged so that we
 don't overload the servers too much.
 
-# What should we do to get started?
+## What should we do to get started?
 
 * If you haven't yet, complete jpa04, which is to get a dev instance of this app running.  You'll need a dev instance to be able to do any dev work, so if you didn't do jpa04 yet, that's now your higher priority.
 * If you *did* do jpa04 already, resync your dev instance with the main branch, which may have changed since you completed jpa04.
@@ -220,7 +220,7 @@ don't overload the servers too much.
 * For Happycows: play the game as a team!
 
 
-# Staff Information
+## Staff Information
 
 Information in the dropdown below is intended for course staff.  Students are welcome to look at it, but it's really targetted at a different audience.
 
@@ -230,7 +230,7 @@ Staff information for legacy code phase
 </summary>
 
 
-## Creating the team repos
+### Creating the team repos
 
 Use the scripts in <https://github.com/ucsb-cs156-f26/membership-scripts> to create the repos and set them up with branch protections, etc.
 
@@ -244,7 +244,7 @@ Be careful with the regex:
 
 <img width="335" height="407" alt="Run workflow form with the team-name regex set to f25-0[5678], the assignment name set to 'proj-dining', visibility 'public' and access level 'maintain'" src="https://github.com/user-attachments/assets/9a873308-e1a1-4bd6-a001-8bfe560dddcc" />
 
-## Setting up Kanban boards
+### Setting up Kanban boards
 
 To set up Kanban boards for the legacy code project:
 
@@ -268,12 +268,12 @@ To set up Kanban boards for the legacy code project:
 5. If you do these operations consecutively, in order from first to last team, you'll get a range of
    project numbers, e.g. twelve projects ranging in number from `43` to `54`.
 
-## Add project numbers (kanban board numbers) to Front matter
+### Add project numbers (kanban board numbers) to Front matter
 
 Next, put these numbers in `_config.yml` file of the repo for the course website.
 
 
-## Link the kanban board to the repos
+### Link the kanban board to the repos
 
 Use the script: <https://github.com/ucsb-cs156-f26/membership-scripts/actions/workflows/45-link-team-projects.yml>
 
@@ -282,11 +282,11 @@ NOTE: This must be done separately for each project, e.g.
 * Run again for proj-dining
 * etc.
 
-## Preparing starter repos
+### Preparing starter repos
 
 Each of the starter repos needs the following preparation
 
-### Set CODEOWNERS
+#### Set CODEOWNERS
 
 Put the github ids of the instructor, TAs and LAs (anyone that can merge into main) into this file:
 
@@ -297,7 +297,7 @@ Put the github ids of the instructor, TAs and LAs (anyone that can merge into ma
 * <https://github.com/ucsb-cs156/proj-frontiers/blob/main/.github/CODEOWNERS>
 * <https://github.com/ucsb-cs156/proj-happycows/blob/main/.github/CODEOWNERS>
 
-### Set up branch protections
+#### Set up branch protections
 
 This workflow sets up branch protections for legacy code repos, as well as populating the `gh-pages` branch and setting up github pages.
 
@@ -305,11 +305,11 @@ However, you should not run it until the repos are populated with the starter co
 
 * <https://github.com/ucsb-cs156-f26/membership-scripts/blob/main/.github/workflows/70-setup-project-repo.yml>
 
-### Be sure issues you want students to work on are tagged
+#### Be sure issues you want students to work on are tagged
 
 Check the issues list. Make a tag (e.g. `f26`) for the issues you want the students to work on.
 
-### Set variable to used used by workflow 99
+#### Set variable to used used by workflow 99
 
 In workflow 99, the tag gets its value from the organization variable QXX which should be set to match the tag (e.g. `f26`) that's 
 applied to the issues you want to bulk copy over.
@@ -321,14 +321,14 @@ It should look like this:
 <img width="1065" alt="'Actions secrets and variables' page with the Variables tab selected, listing one organization variable named QXX with value S24 and visibility 'All repositories'" src="https://github.com/ucsb-cs156/s24/assets/1119017/4882662f-407a-4e8a-9ad5-a40d21957799">
 
 
-# Why we don't create team repos with a fork
+## Why we don't create team repos with a fork
 
 We don't use the `fork` approach for this reason: If we created the team repos as forks, then every time students create a PR, the default would be a PR back to the main repo.  This would be
 fine if each of the teams was working on an independent set of tasks, but if the design is to have each of the teams work on the *same* set of tasks, then their PRs would clash and be redundant.
 
 So, instead, we create independent repos in the course organization for the class offering (e.g. <https://github.com/ucsb-cs156-f23>, or <https://github.com/ucsb-cs156-s24>, etc.) that are initially populated with the `main` branch of the repo from the <https://github.com/ucsb-cs156/> organization.
 
-# Set up project channels
+## Set up project channels
 
 In the Slack workspace, set up channels for each project:
 
@@ -341,10 +341,10 @@ In the Slack workspace, set up channels for each project:
 You can click "Skip for Now" and add folks to the channels later, or invite the students and staff to add themselves to the channels.
 
 
-## Populate repos
+### Populate repos
 
 
-### Initial setup of directory
+#### Initial setup of directory
 
 First, `cd` into an appropriate directory.  I use `~/github/ucsb-cs156-f26`, like this:
 
@@ -353,7 +353,7 @@ mkdir -p ~/github/ucsb-cs156-f26
 cd ~/github/ucsb-cs156-f26
 ```
 
-### Clone all repos; set up starter remotes
+#### Clone all repos; set up starter remotes
 
 Then, clone all of the repos if you haven't yet, and for each one,
 add a remote for the starter code.
@@ -377,7 +377,7 @@ clone_and_setup_starter frontiers 09 10 11 12
 clone_and_setup_starter happycows 13 14 15 16
 ```
 
-### Update from starter
+#### Update from starter
 
 This should be run at least once to set up the repos, then periodically to get
 updates to the starter code as needed:
@@ -402,11 +402,11 @@ update_from_starter frontiers 09 10 11 12
 update_from_starter happycows 13 14 15 16
 ```
 
-## Configure repos
+### Configure repos
 
 Use this script: <https://github.com/ucsb-cs156-f26/membership-scripts/actions/workflows/70-setup-project-repo.yml>
 
-## Populate the issues
+### Populate the issues
 
 First, check that the issue for the project are the ones you want, i.e. that you've marked
 the issues in the starter repo (e.g. <https://github.com/ucsb-cs156/proj-happycows> ) that you want
@@ -420,7 +420,7 @@ Finally, run workflow 99 to populate the issues list:
 
 When it finishes, the issues that were tagged with for example `f23` should appear in the issues list.  Student can then add them to the Kanban board as they see fit.
 
-## Setting up Dokku Deployments
+### Setting up Dokku Deployments
 
 We typically set up the following deployments as staff:
 
@@ -436,7 +436,7 @@ The students are then encouraged to set up personal deployments using the projec
 
 Students may create additional deployments if needed.
 
-## dokku cleanup
+### dokku cleanup
 
 It's a good idea to clean up the dokku deployments.
 
@@ -500,11 +500,11 @@ ripve3-zfs/subvol-3243-disk-0              8388608    3295488    5093120  40% /
 pconrad@csilvm-01:~/github/ucsb-cs156-m23/dokku-scripts$ 
 ```
 
-## End Game
+### End Game
 
 This section describes what happens at the very end of the quarter to wrap things up.
 
-### Draft PR for each team
+#### Draft PR for each team
 
 After all PRs are merged or closed (or at least almost all), you can make a draft PR for each team.
 

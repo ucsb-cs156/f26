@@ -487,20 +487,20 @@ Also, and I can't emphasize this enough: **keep each PR small**.   We are trying
 
 When all of your issues are either complete, or at least have open pull requests, turn your attention to helping the team to get finished.
 
-# When done with your issues: check in with the team
+## When done with your issues: check in with the team
 
 * See if there are code reviews that you can help with
 * See if anyone else on the team needs help with their tasks
 
-# What comes after {{page.title}}
+## What comes after {{page.title}}
 
 After {{page.title}}, we have one more team assignment, {{page.next_assignment}} where we focus on integration and end-to-end testing.  After that, we start the legacy code projects.
 
-# Asking for help
+## Asking for help
 
 If you need additional guidance, ask on the {% include slack.html channel="help-lecture-discussion" %} channel during class time, or on {% include slack.html channel="help-team02" %} outside of class time.
 
-# When you are done
+## When you are done
 
 When all branches are merged to main, and all tasks on the Kanban board are in the done column, please submit on Gradescope, as you did for {{page.prev_assignment}}.  Submission for {{page.title}} is on Gradescope, not on Canvas.
 
@@ -512,7 +512,7 @@ You submit {{page.title}} once for the whole team, not once per person:
 
 If your team submits again later, check that all of the team members are still listed on the new submission.
 
-## Videos
+### Videos
 
 The following videos for {{page.title}} contain helpful information about carrying out the various steps.
 
@@ -533,7 +533,7 @@ Note that these videos refer to **team03** instead of **team02** (we eliminated 
 | [FrontEnd Testing part 2](https://youtu.be/veqgRNpg5BA) | 14 minutes |  `npm run coverage` (continued) |
 | [FrontEnd Testing part 3](https://youtu.be/e_XqCwnplfI) | 19 minutes | `eslint` and `stryker` |
 
-## New Videos
+### New Videos
 
 The following videos for {{page.title}} contain helpful information about carrying out the various steps, and are *new* for Fall 2024.
 
@@ -554,7 +554,7 @@ The following videos for {{page.title}} contain helpful information about carryi
 
 Total running time: 7 hours, 59 minutes
 
-## Staff information
+### Staff information
 
 <details markdown="1">
 <summary markdown="1">
@@ -615,7 +615,7 @@ The next step was probably already done for an earlier assignment, but just in c
 * Run workflow 99 on each repo to set up the backlog of issues (see links below).
 * Populate each kanban board.
 
-### Links for staff setup
+#### Links for staff setup
 
 | Repo | Kanban Board | GH Pages | Action 99 |
 |-----|-----|------|----|{% for t in site.teams %}
@@ -623,7 +623,7 @@ The next step was probably already done for an earlier assignment, but just in c
 
 
 
-### If setting up starter code and Kanban boards for students
+#### If setting up starter code and Kanban boards for students
 
 **Clone all repos**: change directory into a directory where you can clone all of the repos like this:
 
@@ -673,7 +673,7 @@ do
 done
 ```
 
-## Workflows to set up branch protection, etc
+### Workflows to set up branch protection, etc
 
 Once each repo has a main branch, consider running workflow 71 from the 
 membership-scripts repo which sets up branch protection rules.

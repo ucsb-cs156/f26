@@ -5,9 +5,7 @@ layout: default
 parent: info
 ---
 
-# {{page.title}} 
-
-**{{page.description}}**
+# {{page.title}} - {{page.description}}
 
 After you complete the software installation steps ([MacOS](software_macos.html) or [Windows/WSL](software_wsl.html), starting from the [Software](software.html) page), you can use this checklist to make sure that you've done everything properly.
 
@@ -15,7 +13,7 @@ There are separate checklists for Mac and Windows/WSL, with the same items in th
 
 Items marked **(Week 3)** are not needed for the first two weeks of the course.
 
-# MacOS
+## MacOS
 
 Throughout, "command prompt" means "Terminal Window" or "Shell Window".
 
@@ -40,7 +38,7 @@ Throughout, "command prompt" means "Terminal Window" or "Shell Window".
    Note the difference between [nvm (node version manager)](https://ucsb-cs156.github.io/topics/node/node_nvm.html) and [npm (node package manager)](https://ucsb-cs156.github.io/topics/node/node_npm.html).
    * You can type `nvm install {{site.node_lts}}` and it should either install node {{site.node_lts}} and npm {{site.npm_lts}}, or tell you that it is already installed.
 
-# Windows/WSL
+## Windows/WSL
 
 Throughout, "command prompt" means a **WSL** "Terminal Window" or "Shell Window" (not Windows Powershell).
 

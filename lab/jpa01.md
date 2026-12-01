@@ -301,13 +301,13 @@ When you have a running web app on Dokku, make a submission on Gradescope here:
 * <{{page.gradescope_link}}>
 
 
-# Staff Info
+## Staff Info
 
 <details markdown="1">
 <summary markdown="1">Information in this section is for staff.  You are welcome to read it if you like.
 </summary>
 
-## Before this lab
+### Before this lab
 
 * Set up STARTER-jpa01
 * Set up autograder on Gradescope

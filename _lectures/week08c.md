@@ -7,7 +7,7 @@ layout: default
 parent: lectures
 ---
 
-# {{page.title}} - {{page.descripion}}
+# {{page.title}} - {{page.description}}
 
 What is is that is due today?
 
@@ -34,27 +34,27 @@ You can read more about those below.
 
 {% include pr_end_game.md %}
 
-# team04 and final summary PR
+## team04 and final summary PR
 
 {% include final_summary_pr.md %}
 
-# Final Class Meeting
+## Final Class Meeting
 
 {% include final_class_meeting.md %}
 
-# Release Notes
+## Release Notes
 
 {% include release_notes.md %}
 
-# Final Presentation
+## Final Presentation
 
 {% include final_presentation.md %}
 
-# Example Videos
+## Example Videos
 
 {% include example_videos.md %}
 
-# Final Exam
+## Final Exam
 
 {% include final_exam.md %}
 

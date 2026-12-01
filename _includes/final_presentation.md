@@ -3,7 +3,7 @@
 Notes about the final presentation
 </summary>
 
-# Notes about the final presentation
+### Notes about the final presentation
 
 The final presentation should be a team effort, and should highlight all of the PRs that got merged into the main branch.
 
@@ -21,7 +21,7 @@ That is:
 * Show internals of code only after explaining the user facing functions, and even then, only if you have left over time.
 
   
-# Instructions for your video:
+### Instructions for your video:
 
 Here's a tutorial [video on making demo videos from CS48 S20](https://youtu.be/k0Je8ASh4jo) (Video inception)
 

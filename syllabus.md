@@ -316,11 +316,11 @@ the instructor's discretion, within the bounds of UC policy.
 
 (end of original syllabus)
 
-# Syllabus additions
+## Syllabus additions
 
 (Added 10/26/2026)
 
-## Communicating to your team about issues affecting performance (e.g. illnesses)
+### Communicating to your team about issues affecting performance (e.g. illnesses)
 
 If you are sick, or otherwise going through something beyond your control, it's understandable that your contributions to your team may suffer.
 
@@ -333,7 +333,7 @@ If that's not going to happen (even if for a completely understandable reason), 
 
 And it gives the course staff (and in the professional world, your management), an opportunity to adjust deadlines and/or work assignments to ensure that the big picture goals are still met.   This is what responsible professionals do.
 
-## Use of AI (both code completion and Agentic AI) in CMPSC 156
+### Use of AI (both code completion and Agentic AI) in CMPSC 156
 
 I got a message from a student that was somewhat concerned because they had accidentally clicked the "Assign to Copilot" button in Github, and ended up with code contributed by Copilot.  They were approaching me apologizing, as if they had done something wrong, and assuring me that they went back and did everything by hand.
 

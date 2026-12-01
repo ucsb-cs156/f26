@@ -3,8 +3,6 @@
 Notes about the final class meeting (During Assigned Final Exam Slot, Wed. Dec 9, 7:30-10pm)
 </summary>
 
-# Final Class Meeting
-
 The final class meeting will take place during the scheduled final exam slot for the course, which is:
 
 * Wednesday, December 9, 2026 7:30 PM - 10:30 PM

@@ -7,7 +7,7 @@ layout: default
 parent: lectures
 ---
 
-# {{page.title}} - {{page.descripion}}
+# {{page.title}} - {{page.description}}
 
 ## What's left:
 
@@ -16,10 +16,10 @@ parent: lectures
 * Final Retro
   * Please do your final retro today, tomorrow, or at the latest, during class time on Thursday.
 
-# This week:
+## This week:
 
 
-# team04 and final summary PR
+## team04 and final summary PR
 
 {% include final_summary_pr.md %}
 
@@ -36,7 +36,7 @@ parent: lectures
 
 {% include example_videos.md %}
 
-# Next week
+## Next week
 
 ## Final Class Meeting
 

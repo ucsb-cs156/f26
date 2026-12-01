@@ -4,7 +4,7 @@ Notes about the final exam
 </summary>
   
   
-# Notes about the final exam
+### Notes about the final exam
   
 The final exam will be an online take home exam, and will be mainly high level questions about the process of software development that you learned in team01, team02, team03 and the legacy code project.
 
@@ -22,7 +22,7 @@ There may be questions about any of the following.  If you've been paying attent
 
 I'll be asking questions about these topics that I think are the type you might be asked as a job interview.  So if you study, study the way you would for a job interview.
 
-# Please do not collaborate on your exam answers.
+### Please do not collaborate on your exam answers.
 
 * Identical text is unlikely to occur if each of you is working indepenently and writing in your own words.
 * If you are copying/pasting text from an online source (e.g. to explain what a retrospective is) be sure that you use "quotation marks" around direct quotations, and **cite your source.**
@@ -41,7 +41,7 @@ I really dont want to spend my time on those, so please don't create conditions 
 
 Work independently, and let your learning speak for itself.
 
-# Clarity and consiseness counts
+### Clarity and consiseness counts
 
 * Small grammar / spelling errors may or may not be penalized; if an interviewer would be confused by the answer, or have some doubt as to your understanding,
   then they count.   If there is no doubt about your understanding, I'm liable to be more lenient.

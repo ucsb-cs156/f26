@@ -26,18 +26,18 @@ If you find typos or problems with the lab instructions, please report these via
   - {% include slack.html channel="help-macos" %}
   - {% include slack.html channel="help-wsl-linux" %}
 
-# Goals
+## Goals
 
 This lab checks that you can successfully edit, compile, run, and submit a simple
 `Hello.java` program to Gradescope for grading.
 
-# We encourage you to do this on your laptop, not CSIL!
+## We encourage you to do this on your laptop, not CSIL!
 
 It is possible to do this assignment on CSIL, but that misses the point.  
 
 Later in the course, we are working with projects that will be too large for your CSIL disk and file quotas (mainly the file quotas, due to the way that the `node_modules` directory is structure.)
 
-## Installing Java with SDKMAN
+### Installing Java with SDKMAN
 
 You should complete the setup steps in <{{page.course_software}}> before starting this lab.
 
@@ -60,7 +60,7 @@ This ensures you are using the exact Java distribution specified by the course f
 Why we are so picky about Java versions (details, if you are curious)
 </summary>
 
-# Why so picky about the version?
+## Why so picky about the version?
 
 To be honest, for this first lab, the version probably doesn't matter.
 
@@ -75,7 +75,7 @@ More info here: <https://ucsb-cs156.github.io/topics/java/java_versions.html>
 
 </details>
 
-# Something for everyone to learn
+## Something for everyone to learn
 
 Note that even if you have done Java programming before, **there
 may be a few things about this `Hello.java` program that may be
@@ -95,7 +95,7 @@ programming practices used in large software projects.
 There a few details, but they are all straightforward.  
 
 
-## Step 1: Basic Orientation
+### Step 1: Basic Orientation
 
 1. Ideally, you will already
    know the following things from previous courses (CMPSC 16, 24, 32).  It is possible that if you are joining UCSB for the first time in this course, some of this may be unfamiliar to you.   The rest of these instructions will assume you know how to do the items in the list below. If not, then let a member of the course staff know,
@@ -121,7 +121,7 @@ There a few details, but they are all straightforward.
    that for this lab.  But you will need Java 25.0.4 via SDKMAN, Maven 3.9.14, and VSCode.
 
 
-## Step 2: Get setup with Gradescope
+### Step 2: Get setup with Gradescope
 
 We will use Gradescope to many of your homework, exams and lab/programming assignments. I have added everyone enrolled in the course to Gradescope by syncing the Canvas roster.   You should have received an email notification with instructions about logging into Gradescope. Once you follow the instructions to set your password, you should have access to our course on Gradescope. You should see {{site.course}} in your {{site.quarter}} courses.
 
@@ -130,7 +130,7 @@ The lab assignment {{page.title}} should appear in your Gradescope dashboard in 
 If you don't see the course {{site.course}} and the assignment {{page.title}}, please check with the staff using {% include slack.html channel="help-lecture-discussion" %} during class, or {% include slack.html channel="help-jpa00" %} outside of class.
 
 
-## Step 3: Configure your machine for git/GitHub
+### Step 3: Configure your machine for git/GitHub
 
 We want to be able to use `git` and GitHub with ssh links, so we need to set up public-key/private-key pairs.
 
@@ -147,7 +147,7 @@ We also want to set up `git` so that it records our commits properly.
     - <https://ucsb-cs156.github.io/topics/git/git_overview.html>
 
 
-## Step 4: Finding your jpa00 repo on GitHub
+### Step 4: Finding your jpa00 repo on GitHub
 
 Open a web browser and login to GitHub, then navigate to the course organization page, <{{page.course_org}}>.
 
@@ -156,7 +156,7 @@ that you'll be using for this assignment.
 
 This is currently an empty private repo.  In the next step, we'll clone this empty repo into a directory, either on your CSIL account, or on your local system.
 
-## Step 5: Cloning the repo
+### Step 5: Cloning the repo
 
 
 1. Make a directory somewhere on your computer for your work in CS156.  It is often convenient to make that under you "home directory", i.e. `~/cs156` subdirectory.  On both MacOS and WSL you can do that with these commands:
@@ -215,7 +215,7 @@ This is currently an empty private repo.  In the next step, we'll clone this emp
 
    We are now ready to pull in some starter code.
 
-## Step 6: Locate the starter code.
+### Step 6: Locate the starter code.
 
 First, let's take a look at this remote on GitHub, here:
 
@@ -228,7 +228,7 @@ You should see that the `README.md` for this repo has an explanation of the cont
 
 Next, we'll add this starter code as a second *remote* for our repo.
 
-## Step 7: A remote for starter
+### Step 7: A remote for starter
 
 If you've used `git` before, you
 may be familiar with the command:
@@ -275,7 +275,7 @@ starter	git@github.com:{{page.course_org_name}}/STARTER-{{page.title}}.git (push
 %
 </tt>
 
-## Step 8: Pull Starter Code into your Repo
+### Step 8: Pull Starter Code into your Repo
 
 The next step is to pull the starter code into your repo, and then push
 that code to your origin repo on GitHub.
@@ -297,7 +297,7 @@ You should see that instead of an empty repo, you now have a copy of the starter
 The starter code should compile and run, and can even be submitted to Gradescope for a grade.   Of course, it won't be for full credit, but we can at least make sure that the mechanisms are working.  So let's give it a try.
 
 
-## Step 9: Enable Verified Commits
+### Step 9: Enable Verified Commits
 
 In this step, we set up verified/signed commits.  
 
@@ -309,7 +309,7 @@ If you complete this lab on one machine, but later switch to another for working
 
 What we are doing in this step applies to all of your Github work on that machine, so it isn't necessary to do it on individual repos or for different courses.
 
-### Step 9a: Configure `user.name` and `user.email`
+#### Step 9a: Configure `user.name` and `user.email`
 
 To set your name and email for your whole git installation, run the following commands. The email will need to be one associated with your GitHub Account.
 
@@ -321,7 +321,7 @@ git config --global user.name "Your Name"
 git config --global user.email "email@ucsb.edu"
 ```
 
-### Step 9b: Create an ssh key
+#### Step 9b: Create an ssh key
 
 Next, you'll need an ssh public key/private key pair. 
 
@@ -339,7 +339,7 @@ If you don't have one on this machine, follow these instructions to create one:
 * <https://ucsb-cs156.github.io/topics/GitHub/github_ssh_keys.html>.  
 
 
-### Step 9c: Configure Github for signing keys
+#### Step 9c: Configure Github for signing keys
 
 
 Once you've made an ssh key, you have to tell github it exists. For most students, the commands will be below. 
@@ -359,7 +359,7 @@ So that you don't have to remember to sign each commit as you make it, you can r
 git config --global commit.gpgsign true
 ```
 
-### Step 9c: Configure local git for signing keys
+#### Step 9c: Configure local git for signing keys
 
 Now run these commands:
 
@@ -381,7 +381,7 @@ git config --global gpg.ssh.allowedSignersFile ~/.config/git/allowed_signers
 
 This is mainly needed so that the `git log --show-signature` command works properly.
 
-### Step 9d: Configure Github for signing keys
+#### Step 9d: Configure Github for signing keys
 
 
 Next, you need to upload your *public* key to Github as a *signing key*.  This is different from uploading it to Github for accessing repos, which you probably have already done previously. 
@@ -430,7 +430,7 @@ Paste the key you copied into the key field.
 
 Once the key is uploaded, you're all set to be able to sign your commits!
 
-## Step 10: Compile and run the Starter code
+### Step 10: Compile and run the Starter code
 
 To compile the starter code, return to a shell prompt in the directory where your cloned your repo.  You should see, when you type `ls`, that
 the file `pom.xml` is in the current directory.  For best results, you should always run Maven from this directory.
@@ -471,7 +471,7 @@ You should eventually change this line to produce the correct output.
 But, don't do that just yet.  Let's first see what happens when you submit a program with errors in it to Gradescope.
 
 
-## Step 11: Submit incorrect Java code to Gradescope
+### Step 11: Submit incorrect Java code to Gradescope
 
 In this step, we'll see what happens when you submit two incorrect program to Gradescope.  We aren't grading this step, so you *could* skip it, but we strongly encourage you to do it anyway, because it's important to be able to understand how the autograders work on a simple case before dealing with a more complex case.
 
@@ -528,7 +528,7 @@ This, of course, has a syntax error.
 
 Try using `mvn compile` and see what happens when you compile this.
 
-## Step 12: Submit correct Java code to Gradescope
+### Step 12: Submit correct Java code to Gradescope
 
 Now, fix the code so that it produces the correct output.  
 
@@ -596,7 +596,7 @@ Then submit to Gradescope again.
 
 Once you see that you have a score of 100 for {{page.title}} on Gradescope, you are *done* with the *required* work for {{page.title}}. However, you are encouraged to look at the README.md file in your lab00 repo and go through the explanation of the files in the repo.  Some of this may be review, but some if it may be new to you, especially if you have not used Maven before.   We'll be using Maven throughout the course, so it's good to get familiar with how Maven works in this very small `Hello World` program before we see a more complex example.
 
-# Step 13: Bonus Step: GitHub Student Developer Pack
+## Step 13: Bonus Step: GitHub Student Developer Pack
 
 The GitHub Student Developer Pack is a package of free stuff that you can get if you are a university student.
 
@@ -609,13 +609,13 @@ You may need those additional benefits for some of the assignments in this cours
 We may include details about configuring your VSCode installation for Github Copilot in a future lab; it's a very useful tool, especially for large code bases, and working with complex frameworks such as Spring Boot and React.
 
 
-# Staff Info
+## Staff Info
 
 <details markdown="1">
 <summary markdown="1">Information in this section is for staff.  You are welcome to read it if you like.
 </summary>
 
-## Before this lab
+### Before this lab
 
 * Set up STARTER-jpa00
 * Set up autograder on Gradescope

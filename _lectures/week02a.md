@@ -7,6 +7,8 @@ layout: default
 parent: lectures
 ---
 
+# {{page.title}} - {{page.description}}
+
 
 ## Today's work
 

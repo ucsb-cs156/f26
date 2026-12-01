@@ -7,7 +7,7 @@ layout: default
 parent: lectures
 ---
 
-# {{page.title}} - {{page.descripion}}
+# {{page.title}} - {{page.description}}
 
 ## What's left:
 
@@ -22,7 +22,7 @@ parent: lectures
   * Look for an email from WSU with a Qualtrics survey; this is a homework grade.
   * Please complete it sometime during finals week.
 
-# team04 and final summary PR
+## team04 and final summary PR
 
 {% include final_summary_pr.md %}
 
@@ -38,7 +38,7 @@ parent: lectures
 
 {% include example_videos.md %}
 
-# Next week
+## Next week
 
 ## Final Class Meeting
 
